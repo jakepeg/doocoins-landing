@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A fun saving vs spending activity for ages 8-10. Print it, copy it, and get DooCoins to turn it into a rewarded task for your child.">
+  <!-- PREVIEW ONLY: noindex until Jake reviews and approves this page for the Batch 1 publish. Not in sitemap.xml. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Saving vs Spending Activity for Kids (Ages 8-10) | DooQuests">
+  <meta property="og:description" content="A 20-minute saving vs spending quest for ages 8-10. Three jars, some coins, and a plan for every coin. Print it or copy it — no sign-up.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Saving vs Spending Activity for Kids (Ages 8-10) | DooQuests">
+  <meta name="twitter:description" content="A 20-minute saving vs spending quest for ages 8-10. Three jars, some coins, and a plan for every coin.">
+  <link rel="canonical" href="https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html">
+  <!-- NOTE: root-relative paths. Quest pages live 3 levels deep
+       (/quests/ages-8-10/money/...), so relative links like "style.css"
+       would break. Existing root pages use relative paths; quest pages
+       must use the leading slash. -->
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <title>Saving vs Spending Activity for Kids (Ages 8-10) | Free Printable Quest | DooQuests</title>
+  <!-- NO Google Analytics / gtag on quest pages. The live site's other pages
+       carry gtag G-RWNWT85LRH; the PRD forbids third-party analytics and
+       trackers on DooQuests pages, so it is deliberately NOT copied here. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "Saving vs Spending Activity for Kids (Ages 8-10)",
+    "description": "A 20-minute money quest for ages 8-10. Children sort coins into Save, Spend and Give jars and make a plan for every coin.",
+    "totalTime": "PT20M",
+    "supply": [
+      { "@type": "HowToSupply", "name": "Three jars, pots or envelopes" },
+      { "@type": "HowToSupply", "name": "Coins or tokens" },
+      { "@type": "HowToSupply", "name": "Paper labels and a pen" }
+    ],
+    "step": [
+      { "@type": "HowToStep", "name": "Label the jars", "text": "Label the three jars Save, Spend and Give." },
+      { "@type": "HowToStep", "name": "Count the coins", "text": "Count out 10 coins together and put them in a pile." },
+      { "@type": "HowToStep", "name": "Plan every coin", "text": "Decide together how many coins go in each jar, so every coin has a job." },
+      { "@type": "HowToStep", "name": "Say why", "text": "For each jar, say in one sentence what the coins in it are for." },
+      { "@type": "HowToStep", "name": "Check the plan", "text": "Add the three jars together. If the total is not 10, move coins until it is." }
+    ]
+  }
+  </script>
+  <style>
+    /* ============================================================
+       PROPOSED addition to style.css at publish time.
+       These quest-card styles do not exist in style.css yet.
+       They are kept in this <style> block in the DRAFT template only
+       so the template renders standalone for review. At publish,
+       move them into style.css and delete this block.
+       ============================================================ */
+    .quest-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .quest-badge {
+      display: inline-block; padding: 5px 14px; border-radius: 20px;
+      font-size: 0.85rem; font-weight: 600;
+      background: var(--bg-white); color: var(--text-primary);
+      border: 1px solid rgba(11, 52, 78, 0.15);
+    }
+    .quest-badge--points { background: var(--teal); color: var(--white); border-color: var(--teal); }
+    .quest-badge--draft { background: #fff3cd; color: #664d03; border-color: #ffda6a; }
+    .quest-card { background: var(--bg-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border: 1px solid rgba(11, 52, 78, 0.08); padding: 24px 28px; margin-bottom: 24px; }
+    .quest-card h2 { font-size: 1.4rem; margin-bottom: 10px; }
+    .quest-card h3 { font-size: 1.1rem; margin: 20px 0 8px; }
+    .quest-card p { color: var(--text-secondary); margin-bottom: 12px; }
+    .quest-card ol { list-style: decimal; padding-left: 24px; color: var(--text-secondary); }
+    .quest-card ol li { margin-bottom: 10px; line-height: 1.6; }
+    .quest-card ul { list-style: disc; padding-left: 24px; color: var(--text-secondary); }
+    .quest-card ul li { margin-bottom: 6px; line-height: 1.6; }
+    .quest-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 20px 0 8px; }
+    .quest-note { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 4px; }
+    .points-stepper { display: inline-flex; align-items: center; gap: 0; border: 2px solid var(--navy); border-radius: var(--radius-sm); overflow: hidden; }
+    .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
+    .points-stepper button:hover { background: var(--bg-alt); }
+    .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
+    .copy-dialog { display: none; position: fixed; inset: 0; background: rgba(7, 38, 56, 0.6); z-index: 2000; align-items: center; justify-content: center; padding: 24px; }
+    .copy-dialog.open { display: flex; }
+    .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
+    .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
+    @media print {
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      body { background: #fff; }
+      .chore-header { padding-top: 0; background: none; color: #000; }
+      .chore-header p { color: #333; }
+      .quest-card, .fact-box { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="/">
+        <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+        <span class="logo-text">DooCoins</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#features">Features</a>
+        <a href="/#family-plus">Family+</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/quests/">Quests</a>
+      </div>
+      <button class="burger-toggle" id="burgerToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/#features">Features</a>
+      <a href="/#family-plus">Family+</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/quests/">Quests</a>
+    </div>
+  </header>
+
+  <header class="chore-header">
+    <div class="container chore-layout">
+      <nav class="bread-links" aria-label="Breadcrumb">
+        <a href="/quests/">Quests</a> &rsaquo;
+        <a href="/quests/ages-8-10/">Ages 8&ndash;10</a> &rsaquo;
+        <a href="/quests/ages-8-10/money/">Money</a>
+      </nav>
+      <h1>Saving vs Spending Quest, Ages 8&ndash;10</h1>
+      <p>Three jars, ten coins, and a plan for every coin. In about 20 minutes your child decides what to save, what to spend, and what to give — and says why.</p>
+    </div>
+  </header>
+
+  <main class="chore-main">
+    <article class="container chore-layout">
+
+      <section class="fact-box" aria-label="Quest summary">
+        <p><strong>What it is:</strong> a saving vs spending activity for ages 8&ndash;10. Your child sorts 10 coins into Save, Spend and Give jars, then explains each choice. <strong>Time:</strong> about 20 minutes. <strong>Needs:</strong> three jars or envelopes, coins or tokens, paper labels and a pen.</p>
+      </section>
+
+      <div class="quest-badges" aria-label="Quest details">
+        <span class="quest-badge">Ages 8&ndash;10</span>
+        <span class="quest-badge">Money</span>
+        <span class="quest-badge">About 20 minutes</span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
+        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+      </div>
+
+      <section class="quest-card" id="questCard" aria-labelledby="quest-title">
+        <h2 id="quest-title">The Three-Jar Quest</h2>
+        <p>Every coin has a job. Some coins are for later, some are for now, and some are for helping someone else. Today your child gives all 10 coins a job — and the grown-up checks the plan adds up.</p>
+
+        <h3>You will need</h3>
+        <ul>
+          <li>Three jars, pots or envelopes</li>
+          <li>10 coins or tokens</li>
+          <li>Paper labels and a pen</li>
+        </ul>
+
+        <h3>What to do</h3>
+        <ol>
+          <li><strong>Label the jars.</strong> Write Save on one, Spend on the second, and Give on the third. Put them in a row where everyone can see them.</li>
+          <li><strong>Count the coins.</strong> Count out 10 coins together and put them in a pile in the middle. These are the coins to plan with.</li>
+          <li><strong>Plan every coin.</strong> Talk through each coin before it goes in a jar. Saving means putting a coin aside to use later. Spending means using a coin now. Giving means using a coin to help someone else.</li>
+          <li><strong>Say why.</strong> For each jar, your child says in one sentence what those coins are for — for example, "These coins are for the book I want next month."</li>
+          <li><strong>Check the plan.</strong> Add the three jars together. If the total is not 10, move coins around until it is. A coin saved does not grow on its own — it grows when you add more coins to the jar.</li>
+        </ol>
+
+        <h3>Go further</h3>
+        <p>Ask a grown-up to look up how a real savings account works, and talk about what is the same and what is different from your jars.</p>
+
+        <h3>Grown-up check-ins</h3>
+        <ul>
+          <li><strong>Show me:</strong> show me your three jars. Which jar has the most coins, and why did you choose that?</li>
+          <li><strong>Tell me:</strong> tell me what you are saving for, and how many more coins you need to reach it.</li>
+        </ul>
+
+        <p><strong>Adult supervision:</strong> a grown-up stays nearby for this activity. No card details, no shopping sites, and no real money needs to change hands — coins or tokens work just as well.</p>
+
+        <div class="quest-actions">
+          <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
+          <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
+            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 coins</output>
+            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          </span>
+        </div>
+        <p class="quest-note">Suggested reward only — your family sets the coins. There is no fixed exchange rate between coins and real money.</p>
+
+        <div class="quest-actions" id="getDooCoins">
+          <a class="btn btn-primary" href="https://apps.apple.com/us/app/doocoins-parent/id6756608935">Get DooCoins on the App Store</a>
+          <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.doocoins.parent">Get DooCoins on Google Play</a>
+        </div>
+        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; Saving vs Spending Quest, Ages 8&ndash;10 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html</p>
+      </section>
+
+      <section class="chore-section" aria-labelledby="more-title">
+        <h2 id="more-title">More quests</h2>
+        <p>More Money quests for ages 8&ndash;10 are coming with Batch 1. <!-- DRAFT: these links must only ship once the linked pages exist (pre-publish check, PLAN.md §13). Do not publish this page with dead links. --></p>
+        <div class="age-grid">
+          <a href="/quests/ages-8-10/money/save-for-a-goal-tracker.html">Save for a Goal Tracker</a>
+          <a href="/quests/ages-8-10/money/price-detective.html">The Price Detective</a>
+          <a href="/quests/ages-8-10/math/multiplication-array-game.html">Multiplication Array Game</a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="logo" href="/">
+          <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+          <span class="logo-text">DooCoins</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="/quests/">Quests</a>
+        <a href="/chores-by-age.html">Chores by Age</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="mailto:hello@doo.co">hello@doo.co</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 DooCoins. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="copy-dialog" id="copyDialog" role="dialog" aria-modal="true" aria-labelledby="copyDialogTitle">
+    <div class="copy-dialog-box">
+      <h2 id="copyDialogTitle">Copy this quest</h2>
+      <p>Copying to the clipboard was blocked, so the text is selected below. Copy it yourself with Ctrl+C or Cmd+C.</p>
+      <textarea id="copyText" readonly></textarea>
+      <button class="btn btn-primary" type="button" id="copyClose">Done</button>
+    </div>
+  </div>
+
+  <script>
+    // Burger menu — same pattern as the existing site pages.
+    var burgerToggle = document.getElementById('burgerToggle');
+    var mobileMenu = document.getElementById('mobileMenu');
+    burgerToggle.addEventListener('click', function() {
+      burgerToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        burgerToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // Suggested-points stepper. DRAFT placeholder value (10 coins) pending
+    // decision D11 (reward-point range accepted by DooCoins).
+    // Changing the value updates the badge, the print footer and the copy text.
+    var points = 10;
+    var pointsValue = document.getElementById('pointsValue');
+    var pointsBadge = document.getElementById('pointsBadge');
+    function renderPoints() {
+      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+    }
+    document.getElementById('pointsDown').addEventListener('click', function() {
+      if (points > 1) { points -= 1; renderPoints(); }
+    });
+    document.getElementById('pointsUp').addEventListener('click', function() {
+      if (points < 100) { points += 1; renderPoints(); }
+    });
+
+    // Print — one page, navigation hidden by the print stylesheet above.
+    document.getElementById('printBtn').addEventListener('click', function() {
+      window.print();
+    });
+
+    // Copy as text — plain text, no markup (F5).
+    function questText() {
+      return [
+        'Saving vs Spending Quest, Ages 8-10',
+        '',
+        'Three jars, ten coins, and a plan for every coin. In about 20 minutes your child decides what to save, what to spend, and what to give - and says why.',
+        '',
+        'You will need: three jars, pots or envelopes; 10 coins or tokens; paper labels and a pen.',
+        '',
+        '1. Label the jars: Save, Spend and Give.',
+        '2. Count out 10 coins together.',
+        '3. Plan every coin: saving means putting a coin aside to use later; spending means using a coin now; giving means using a coin to help someone else.',
+        '4. Say why: for each jar, say in one sentence what those coins are for.',
+        '5. Check the plan: add the three jars together. If the total is not 10, move coins until it is.',
+        '',
+        'Go further: ask a grown-up to look up how a real savings account works.',
+        '',
+        'Grown-up check-ins: Show me your three jars - which has the most coins, and why? Tell me what you are saving for, and how many more coins you need.',
+        '',
+        'Suggested reward: ' + points + ' coins (your family sets the coins).',
+        'Adult supervision: a grown-up stays nearby. No card details, no shopping sites.',
+        '',
+        'DooQuests - https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html'
+      ].join('\n');
+    }
+    document.getElementById('copyBtn').addEventListener('click', function() {
+      var text = questText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(function() { showCopyDialog(text); });
+      } else {
+        showCopyDialog(text);
+      }
+    });
+    function showCopyDialog(text) {
+      var dialog = document.getElementById('copyDialog');
+      var area = document.getElementById('copyText');
+      area.value = text;
+      dialog.classList.add('open');
+      area.focus();
+      area.select();
+    }
+    document.getElementById('copyClose').addEventListener('click', function() {
+      document.getElementById('copyDialog').classList.remove('open');
+    });
+  </script>
+</body>
+</html>
