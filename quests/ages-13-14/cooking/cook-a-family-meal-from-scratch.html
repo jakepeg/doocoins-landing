@@ -112,6 +112,7 @@
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
     .serves-stepper output { min-width: 92px; }
+    .serves-stepper { margin-bottom: 12px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -137,7 +138,8 @@
     .nav-dropdown summary::marker { content: ""; }
     .nav-dropdown summary::after { content: " \25BE"; font-size: 0.8em; }
     .nav-dropdown ul { position: absolute; top: 100%; left: 0; min-width: 170px; margin: 6px 0 0; padding: 8px 0; list-style: none; background: var(--bg-white); border: 1px solid rgba(11, 52, 78, 0.15); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); z-index: 100; }
-    .nav-dropdown ul li a { display: block; padding: 8px 16px; }
+    .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
+    .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
     .mobile-menu a.mobile-menu__sub { padding-left: 32px; font-size: 0.95rem; }
   </style>
 </head>
@@ -188,8 +190,8 @@
     <div class="container chore-layout">
       <nav class="bread-links" aria-label="Breadcrumb">
         <a href="/quests/">Quests</a> &rsaquo;
-        <a href="/quests/ages-13-14/">Ages 13–14</a> &rsaquo;
-        <a href="/quests/ages-13-14/cooking/">Cooking</a>
+        Ages 13–14 &rsaquo;
+        <a href="/quests/cooking/">Cooking</a>
       </nav>
       <h1>Family Roast Chicken Quest, Ages 13–14</h1>
       <p>Plan it, shop the cupboards, cook it, serve it. A whole roast dinner, from scratch. In about 1 hour 30 minutes your child runs the kitchen like a head chef, with a grown-up on hand.</p>
