@@ -88,7 +88,8 @@
     .nav-dropdown summary::-webkit-details-marker { display: none; }
     .nav-dropdown summary::after { content: " \25BE"; font-size: 0.8em; }
     .nav-dropdown ul { position: absolute; top: 100%; left: 0; min-width: 180px; margin: 8px 0 0; padding: 8px 0; list-style: none; background: var(--bg-white, #fff); border: 1px solid rgba(11, 52, 78, 0.15); border-radius: var(--radius-md, 8px); box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.15)); z-index: 100; }
-    .nav-dropdown ul li a { display: block; padding: 8px 16px; }
+    .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
+    .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
     .mobile-menu__sub { padding-left: 32px !important; font-size: 0.9rem; }
     @media print {
       .quest-photo img { max-height: 220px; object-fit: cover; }
@@ -146,8 +147,8 @@
     <div class="container chore-layout">
       <nav class="bread-links" aria-label="Breadcrumb">
         <a href="/quests/">Quests</a> &rsaquo;
-        <a href="/quests/ages-8-10/">Ages 8&ndash;10</a> &rsaquo;
-        <a href="/quests/ages-8-10/money/">Money</a>
+        Ages 8&ndash;10 &rsaquo;
+        <a href="/quests/money/">Money</a>
       </nav>
       <h1>Saving vs Spending Quest, Ages 8&ndash;10</h1>
       <p>Three jars, ten coins, and a plan for every coin. In about 20 minutes your child decides what to save, what to spend, and what to give, and says why.</p>
@@ -220,11 +221,9 @@
 
       <section class="chore-section" aria-labelledby="more-title">
         <h2 id="more-title">More Quests</h2>
-        <p>More Money Quests for ages 8&ndash;10 are coming with Batch 1. <!-- DRAFT: these links must only ship once the linked pages exist (pre-publish check, PLAN.md §13). Do not publish this page with dead links. --></p>
+        <p>More Money Quests for ages 8&ndash;10 are coming with Batch 1.</p>
         <div class="age-grid">
-          <a href="/quests/ages-8-10/money/save-for-a-goal-tracker.html">Save for a Goal Tracker</a>
-          <a href="/quests/ages-8-10/money/price-detective.html">The Price Detective</a>
-          <a href="/quests/ages-8-10/math/multiplication-array-game.html">Multiplication Array Game</a>
+          <a href="/quests/money/">Browse all Money Quests</a>
         </div>
       </section>
 
