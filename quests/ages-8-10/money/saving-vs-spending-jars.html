@@ -7,7 +7,7 @@
   <!-- PREVIEW ONLY: noindex until Jake reviews and approves this page for the Batch 1 publish. Not in sitemap.xml. -->
   <meta name="robots" content="noindex, nofollow">
   <meta property="og:title" content="Saving vs Spending Activity for Kids (Ages 8-10) | DooQuests">
-  <meta property="og:description" content="A 20-minute saving vs spending quest for ages 8-10. Three jars, some coins, and a plan for every coin. Print it or copy it — no sign-up.">
+  <meta property="og:description" content="A 20-minute saving vs spending quest for ages 8-10. Three jars, some coins, and a plan for every coin. Print it or copy it, no sign-up.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html">
   <meta name="twitter:card" content="summary">
@@ -82,7 +82,7 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -123,28 +123,24 @@
         <a href="/quests/ages-8-10/money/">Money</a>
       </nav>
       <h1>Saving vs Spending Quest, Ages 8&ndash;10</h1>
-      <p>Three jars, ten coins, and a plan for every coin. In about 20 minutes your child decides what to save, what to spend, and what to give — and says why.</p>
+      <p>Three jars, ten coins, and a plan for every coin. In about 20 minutes your child decides what to save, what to spend, and what to give, and says why.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> a saving vs spending activity for ages 8&ndash;10. Your child sorts 10 coins into Save, Spend and Give jars, then explains each choice. <strong>Time:</strong> about 20 minutes. <strong>Needs:</strong> three jars or envelopes, coins or tokens, paper labels and a pen.</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 8&ndash;10</span>
         <span class="quest-badge">Money</span>
-        <span class="quest-badge">About 20 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">20 minutes</span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Three-Jar Quest</h2>
-        <p>Every coin has a job. Some coins are for later, some are for now, and some are for helping someone else. Today your child gives all 10 coins a job — and the grown-up checks the plan adds up.</p>
+        <p>Every coin has a job. Some coins are for later, some are for now, and some are for helping someone else. Today your child gives all 10 coins a job. The grown-up checks the plan adds up.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -158,11 +154,11 @@
           <li><strong>Label the jars.</strong> Write Save on one, Spend on the second, and Give on the third. Put them in a row where everyone can see them.</li>
           <li><strong>Count the coins.</strong> Count out 10 coins together and put them in a pile in the middle. These are the coins to plan with.</li>
           <li><strong>Plan every coin.</strong> Talk through each coin before it goes in a jar. Saving means putting a coin aside to use later. Spending means using a coin now. Giving means using a coin to help someone else.</li>
-          <li><strong>Say why.</strong> For each jar, your child says in one sentence what those coins are for — for example, "These coins are for the book I want next month."</li>
-          <li><strong>Check the plan.</strong> Add the three jars together. If the total is not 10, move coins around until it is. A coin saved does not grow on its own — it grows when you add more coins to the jar.</li>
+          <li><strong>Say why.</strong> For each jar, your child says in one sentence what those coins are for, for example, "These coins are for the book I want next month."</li>
+          <li><strong>Check the plan.</strong> Add the three jars together. If the total is not 10, move coins around until it is. A coin saved does not grow on its own. It grows when you add more coins to the jar.</li>
         </ol>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up how a real savings account works, and talk about what is the same and what is different from your jars.</p>
 
         <h3>Grown-up check-ins</h3>
@@ -171,31 +167,31 @@
           <li><strong>Tell me:</strong> tell me what you are saving for, and how many more coins you need to reach it.</li>
         </ul>
 
-        <p><strong>Adult supervision:</strong> a grown-up stays nearby for this activity. No card details, no shopping sites, and no real money needs to change hands — coins or tokens work just as well.</p>
+        <p><strong>Adult supervision:</strong> a grown-up stays nearby for this activity. No card details, no shopping sites, and no real money needs to change hands. Coins or tokens work just as well.</p>
 
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
           <a class="btn btn-primary" href="https://apps.apple.com/us/app/doocoins-parent/id6756608935">Get DooCoins on the App Store</a>
           <a class="btn btn-outline" href="https://play.google.com/store/apps/details?id=com.doocoins.parent">Get DooCoins on Google Play</a>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; Saving vs Spending Quest, Ages 8&ndash;10 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; Saving vs Spending Quest, Ages 8&ndash;10 &middot; https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More quests</h2>
-        <p>More Money quests for ages 8&ndash;10 are coming with Batch 1. <!-- DRAFT: these links must only ship once the linked pages exist (pre-publish check, PLAN.md §13). Do not publish this page with dead links. --></p>
+        <h2 id="more-title">More Quests</h2>
+        <p>More Money Quests for ages 8&ndash;10 are coming with Batch 1. <!-- DRAFT: these links must only ship once the linked pages exist (pre-publish check, PLAN.md §13). Do not publish this page with dead links. --></p>
         <div class="age-grid">
           <a href="/quests/ages-8-10/money/save-for-a-goal-tracker.html">Save for a Goal Tracker</a>
           <a href="/quests/ages-8-10/money/price-detective.html">The Price Detective</a>
@@ -237,7 +233,7 @@
   </div>
 
   <script>
-    // Burger menu — same pattern as the existing site pages.
+    // Burger menu, same pattern as the existing site pages.
     var burgerToggle = document.getElementById('burgerToggle');
     var mobileMenu = document.getElementById('mobileMenu');
     burgerToggle.addEventListener('click', function() {
@@ -251,15 +247,15 @@
       });
     });
 
-    // Suggested-points stepper. DRAFT placeholder value (10 coins) pending
+    // Suggested-points stepper. Placeholder value (10 DooCoins) pending
     // decision D11 (reward-point range accepted by DooCoins).
     // Changing the value updates the badge, the print footer and the copy text.
     var points = 10;
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -268,12 +264,12 @@
       if (points < 100) { points += 1; renderPoints(); }
     });
 
-    // Print — one page, navigation hidden by the print stylesheet above.
+    // Print: one page, navigation hidden by the print stylesheet above.
     document.getElementById('printBtn').addEventListener('click', function() {
       window.print();
     });
 
-    // Copy as text — plain text, no markup (F5).
+    // Copy as text: plain text, no markup (F5).
     function questText() {
       return [
         'Saving vs Spending Quest, Ages 8-10',
@@ -288,11 +284,11 @@
         '4. Say why: for each jar, say in one sentence what those coins are for.',
         '5. Check the plan: add the three jars together. If the total is not 10, move coins until it is.',
         '',
-        'Go further: ask a grown-up to look up how a real savings account works.',
+        'Level up: ask a grown-up to look up how a real savings account works.',
         '',
         'Grown-up check-ins: Show me your three jars - which has the most coins, and why? Tell me what you are saving for, and how many more coins you need.',
         '',
-        'Suggested reward only — your family sets the DooCoins value, ' + points + ' is a placeholder.',
+        'Suggested reward only, your family sets the DooCoins value, ' + points + ' is a placeholder.',
         'Adult supervision: a grown-up stays nearby. No card details, no shopping sites.',
         '',
         'DooQuests - https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html'
