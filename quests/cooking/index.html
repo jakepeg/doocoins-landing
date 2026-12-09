@@ -16,7 +16,7 @@
   <title>Cooking Quests for Kids | Free Printable Recipes | DooQuests</title>
   <!-- NO Google Analytics / gtag on quest pages (PRD: no third-party trackers). -->
   <style>
-    /* Draft-only styles, same tokens as the quest template. Move into style.css at publish time. */
+    /* Preview-only styles, same tokens as the quest template. Move into style.css at publish time. */
     .quest-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
     .quest-badge { display: inline-block; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; background: var(--bg-white); color: var(--text-primary); border: 1px solid rgba(11, 52, 78, 0.15); }
     .quest-badge--draft { background: #fff3cd; color: #664d03; border-color: #ffda6a; }
@@ -33,6 +33,9 @@
     .quest-list-item h3 a { color: var(--text-primary); text-decoration: none; }
     .quest-list-item p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 8px; }
     .quest-list-item .quest-badge { font-size: 0.8rem; }
+    .age-filter { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+    .age-filter button { padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; background: var(--bg-white); color: var(--text-primary); border: 1px solid rgba(11, 52, 78, 0.25); cursor: pointer; }
+    .age-filter button[aria-pressed="true"] { background: var(--teal); color: var(--white); border-color: var(--teal); }
     @media print {
       .header, .footer, .mobile-menu { display: none !important; }
       body { background: #fff; }
@@ -72,79 +75,86 @@
         <a href="/quests/">Quests</a> &rsaquo; Cooking
       </nav>
       <h1>Cooking Quests, Ages 5&ndash;14</h1>
-      <p>Eleven recipes children can really cook — no heat, hob, oven and a full family meal. Every quest is written for a parent and child to cook together, with UK measures, an allergy note and a grown-up on hand.</p>
+      <p>Easy cooking recipes for kids ages 5–14, from no-heat fruit skewers to spaghetti Bolognese and a family roast.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <div class="quest-badges" aria-label="Draft status">
+      <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Cooking</span>
         <span class="quest-badge">11 quests</span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <!-- Dish of the Day. No-JS fallback shows Rainbow Fruit Skewers (dish 1) with a link to the full list below. With JS, the banner is filled in from the list by day-of-year, so a new quest becomes Dish of the Day on its publish day and then joins the rotation. No external call, no tracking. -->
       <section class="dish-of-day" id="dishOfDay" aria-labelledby="dishTitle">
-        <h2 id="dishTitle">Dish of the Day — Rainbow Fruit Skewers</h2>
+        <h2 id="dishTitle">Dish of the Day: Rainbow Fruit Skewers</h2>
         <a id="dishLink" href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">
           <img id="dishPhoto" src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate">
         </a>
-        <p id="dishSummary">Ages 5–7 · about 20 minutes · No heat. Rainbow fruit on sticks — wash, sort and thread fruit in rainbow order, then eat a rainbow.</p>
+        <p id="dishSummary">Ages 5–7 · 20 minutes · No heat. Rainbow fruit on sticks. Wash, sort and thread fruit in rainbow order, then eat a rainbow.</p>
         <p><a class="btn btn-primary" id="dishButton" href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">Cook it today</a></p>
-        <p class="quest-note">A new Cooking quest joins the list most days — come back tomorrow for a different Dish of the Day. Photo: AI-generated for this draft.</p>
+        <p class="quest-note">A new Cooking quest joins the list most days, come back tomorrow for a different Dish of the Day. Photo: AI-generated for this draft.</p>
       </section>
 
+      <div class="age-filter" role="group" aria-label="Filter quests by age">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="5–7" aria-pressed="false">5–7</button>
+        <button type="button" data-filter="8–10" aria-pressed="false">8–10</button>
+        <button type="button" data-filter="11–12" aria-pressed="false">11–12</button>
+        <button type="button" data-filter="13–14" aria-pressed="false">13–14</button>
+      </div>
+
       <section aria-labelledby="all-cooking-title">
-        <h2 id="all-cooking-title">All Cooking quests</h2>
+        <h2 id="all-cooking-title">All Cooking Quests</h2>
         <div class="quest-list">
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="5–7">
             <a href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html"><img src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a></h3><p>No heat. Thread fruit in rainbow order and eat it.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 20 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a></h3><p>No heat. Thread fruit in rainbow order and eat it.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">20 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="5–7">
             <a href="/quests/ages-5-7/cooking/pitta-pizzas.html"><img src="/quests/cooking/images/pitta-pizzas.jpg" alt="Four small pitta pizzas with cheese, sweetcorn and red pepper"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a></h3><p>Mini pizzas on pitta breads, toppings your way.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 20 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a></h3><p>Mini pizzas on pitta breads, toppings your way.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">20 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="5–7">
             <a href="/quests/ages-5-7/cooking/rice-paper-rolls.html"><img src="/quests/cooking/images/rice-paper-rolls.jpg" alt="Fresh rice paper rolls with vegetables and tofu and peanut dipping sauce"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rice-paper-rolls.html">Rice Paper Rolls</a></h3><p>See-through rolls: dip, fill and roll. No heat.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 25 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rice-paper-rolls.html">Rice Paper Rolls</a></h3><p>See-through rolls: dip, fill and roll. No heat.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">25 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="8–10">
             <a href="/quests/ages-8-10/cooking/banana-pancakes.html"><img src="/quests/cooking/images/banana-pancakes.jpg" alt="A stack of banana pancakes with sliced banana and honey"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/banana-pancakes.html">Banana Pancakes</a></h3><p>Soft, sweet pancakes from spotty bananas.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 20 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/banana-pancakes.html">Banana Pancakes</a></h3><p>Soft, sweet pancakes from spotty bananas.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">20 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="8–10">
             <a href="/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html"><img src="/quests/cooking/images/hidden-veg-tomato-pasta.jpg" alt="A bowl of penne in smooth tomato and carrot sauce with grated cheese"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html">Hidden-Veg Tomato Pasta</a></h3><p>Carrots and courgette disappear into the sauce.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 30 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html">Hidden-Veg Tomato Pasta</a></h3><p>Carrots and courgette disappear into the sauce.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">30 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="8–10">
             <a href="/quests/ages-8-10/cooking/simple-sushi.html"><img src="/quests/cooking/images/simple-sushi.jpg" alt="Sushi rolls filled with cooked chicken, cucumber and avocado with soy sauce"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/simple-sushi.html">Simple Sushi</a></h3><p>Cooked chicken, cucumber and avocado rolls. No raw fish.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 30 minutes + cooling</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/simple-sushi.html">Simple Sushi</a></h3><p>Cooked chicken, cucumber and avocado rolls. No raw fish.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">30 minutes + cooling</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="11–12">
             <a href="/quests/ages-11-12/cooking/homemade-fish-fingers.html"><img src="/quests/cooking/images/homemade-fish-fingers.jpg" alt="Golden fish fingers with ketchup and a lemon wedge"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/homemade-fish-fingers.html">Homemade Fish Fingers</a></h3><p>Flour, egg, breadcrumbs — three bowls, one golden coating.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 30 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/homemade-fish-fingers.html">Homemade Fish Fingers</a></h3><p>Flour, egg, breadcrumbs, three bowls, one golden coating.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">30 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="11–12">
             <a href="/quests/ages-11-12/cooking/cheesy-veg-muffins.html"><img src="/quests/cooking/images/cheesy-veg-muffins.jpg" alt="Cheesy vegetable muffins with sweetcorn and carrot, one cut open"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/cheesy-veg-muffins.html">Cheesy Veg Muffins</a></h3><p>Savoury muffins with sweetcorn, carrot and cheese.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 35 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/cheesy-veg-muffins.html">Cheesy Veg Muffins</a></h3><p>Savoury muffins with sweetcorn, carrot and cheese.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">35 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="11–12">
             <a href="/quests/ages-11-12/cooking/spaghetti-bolognese.html"><img src="/quests/cooking/images/spaghetti-bolognese.jpg" alt="A bowl of spaghetti Bolognese with beef mince sauce and Parmesan"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/spaghetti-bolognese.html">Spaghetti Bolognese</a></h3><p>The family classic: brown, stir and simmer. No rushing.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 45 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/spaghetti-bolognese.html">Spaghetti Bolognese</a></h3><p>The family classic: brown, stir and simmer. No rushing.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">45 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="13–14">
             <a href="/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html"><img src="/quests/cooking/images/cook-a-family-meal-from-scratch.jpg" alt="A roast chicken dinner with potatoes, carrots and green beans"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html">Cook a Family Meal from Scratch</a></h3><p>Plan it, cook it, serve it — a whole roast dinner.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">about 1 hour 30 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html">Family Roast Chicken</a></h3><p>Plan it, cook it, serve it. A whole roast dinner.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">1 hour 30 minutes</span></div>
           </article>
-          <article class="quest-list-item">
+          <article class="quest-list-item" data-band="13–14">
             <a href="/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html"><img src="/quests/cooking/images/soda-bread-from-start-to-finish.jpg" alt="A round loaf of soda bread with a cross on top, with butter"></a>
-            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html">Soda Bread from Start to Finish</a></h3><p>A proper loaf with no yeast and no waiting.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">about 45 minutes</span></div>
+            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html">Soda Bread from Start to Finish</a></h3><p>A proper loaf with no yeast and no waiting.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">45 minutes</span></div>
           </article>
         </div>
-        <p class="quest-note">All 11 pages are drafts — made with AI, awaiting Jake&rsquo;s review. Nothing here is published or in the sitemap.</p>
       </section>
 
     </article>
@@ -192,29 +202,45 @@
     // If JS is off, the page keeps its hard-coded fallback (Rainbow Fruit
     // Skewers, dish 1) and the full list below still works.
     var dishes = [
-      { title: "Rainbow Fruit Skewers", band: "Ages 5–7", time: "about 20 minutes", tag: "No heat. Rainbow fruit on sticks — wash, sort and thread fruit in rainbow order, then eat a rainbow.", href: "/quests/ages-5-7/cooking/rainbow-fruit-skewers.html", img: "/quests/cooking/images/rainbow-fruit-skewers.jpg", alt: "Rainbow fruit skewers on a white plate" },
-      { title: "Pitta Pizzas", band: "Ages 5–7", time: "about 20 minutes", tag: "Oven with adult. Mini pizzas on pitta breads, toppings your way.", href: "/quests/ages-5-7/cooking/pitta-pizzas.html", img: "/quests/cooking/images/pitta-pizzas.jpg", alt: "Four small pitta pizzas with cheese, sweetcorn and red pepper" },
-      { title: "Rice Paper Rolls", band: "Ages 5–7", time: "about 25 minutes", tag: "No heat. See-through rolls: dip, fill and roll.", href: "/quests/ages-5-7/cooking/rice-paper-rolls.html", img: "/quests/cooking/images/rice-paper-rolls.jpg", alt: "Fresh rice paper rolls with vegetables and tofu and peanut dipping sauce" },
-      { title: "Banana Pancakes", band: "Ages 8–10", time: "about 20 minutes", tag: "Hob with adult. Soft, sweet pancakes from spotty bananas.", href: "/quests/ages-8-10/cooking/banana-pancakes.html", img: "/quests/cooking/images/banana-pancakes.jpg", alt: "A stack of banana pancakes with sliced banana and honey" },
-      { title: "Hidden-Veg Tomato Pasta", band: "Ages 8–10", time: "about 30 minutes", tag: "Hob with adult. Carrots and courgette disappear into the sauce.", href: "/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html", img: "/quests/cooking/images/hidden-veg-tomato-pasta.jpg", alt: "A bowl of penne in smooth tomato and carrot sauce with grated cheese" },
-      { title: "Simple Sushi", band: "Ages 8–10", time: "about 30 minutes + cooling", tag: "No heat. Cooked chicken, cucumber and avocado rolls. No raw fish.", href: "/quests/ages-8-10/cooking/simple-sushi.html", img: "/quests/cooking/images/simple-sushi.jpg", alt: "Sushi rolls filled with cooked chicken, cucumber and avocado with soy sauce" },
-      { title: "Homemade Fish Fingers", band: "Ages 11–12", time: "about 30 minutes", tag: "Oven with adult. Flour, egg, breadcrumbs — three bowls, one golden coating.", href: "/quests/ages-11-12/cooking/homemade-fish-fingers.html", img: "/quests/cooking/images/homemade-fish-fingers.jpg", alt: "Golden fish fingers with ketchup and a lemon wedge" },
-      { title: "Cheesy Veg Muffins", band: "Ages 11–12", time: "about 35 minutes", tag: "Oven with adult. Savoury muffins with sweetcorn, carrot and cheese.", href: "/quests/ages-11-12/cooking/cheesy-veg-muffins.html", img: "/quests/cooking/images/cheesy-veg-muffins.jpg", alt: "Cheesy vegetable muffins with sweetcorn and carrot, one cut open" },
-      { title: "Spaghetti Bolognese", band: "Ages 11–12", time: "about 45 minutes", tag: "Hob with adult. The family classic: brown, stir and simmer. No rushing.", href: "/quests/ages-11-12/cooking/spaghetti-bolognese.html", img: "/quests/cooking/images/spaghetti-bolognese.jpg", alt: "A bowl of spaghetti Bolognese with beef mince sauce and Parmesan" },
-      { title: "Cook a Family Meal from Scratch", band: "Ages 13–14", time: "about 1 hour 30 minutes", tag: "Oven with adult. Plan it, cook it, serve it — a whole roast dinner.", href: "/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html", img: "/quests/cooking/images/cook-a-family-meal-from-scratch.jpg", alt: "A roast chicken dinner with potatoes, carrots and green beans" },
-      { title: "Soda Bread from Start to Finish", band: "Ages 13–14", time: "about 45 minutes", tag: "Oven with adult. A proper loaf with no yeast and no waiting.", href: "/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html", img: "/quests/cooking/images/soda-bread-from-start-to-finish.jpg", alt: "A round loaf of soda bread with a cross on top, with butter" }
+      { title: "Rainbow Fruit Skewers", band: "Ages 5–7", time: "20 minutes", tag: "No heat. Rainbow fruit on sticks. Wash, sort and thread fruit in rainbow order, then eat a rainbow.", href: "/quests/ages-5-7/cooking/rainbow-fruit-skewers.html", img: "/quests/cooking/images/rainbow-fruit-skewers.jpg", alt: "Rainbow fruit skewers on a white plate" },
+      { title: "Pitta Pizzas", band: "Ages 5–7", time: "20 minutes", tag: "Oven with adult. Mini pizzas on pitta breads, toppings your way.", href: "/quests/ages-5-7/cooking/pitta-pizzas.html", img: "/quests/cooking/images/pitta-pizzas.jpg", alt: "Four small pitta pizzas with cheese, sweetcorn and red pepper" },
+      { title: "Rice Paper Rolls", band: "Ages 5–7", time: "25 minutes", tag: "No heat. See-through rolls: dip, fill and roll.", href: "/quests/ages-5-7/cooking/rice-paper-rolls.html", img: "/quests/cooking/images/rice-paper-rolls.jpg", alt: "Fresh rice paper rolls with vegetables and tofu and peanut dipping sauce" },
+      { title: "Banana Pancakes", band: "Ages 8–10", time: "20 minutes", tag: "Hob with adult. Soft, sweet pancakes from spotty bananas.", href: "/quests/ages-8-10/cooking/banana-pancakes.html", img: "/quests/cooking/images/banana-pancakes.jpg", alt: "A stack of banana pancakes with sliced banana and honey" },
+      { title: "Hidden-Veg Tomato Pasta", band: "Ages 8–10", time: "30 minutes", tag: "Hob with adult. Carrots and courgette disappear into the sauce.", href: "/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html", img: "/quests/cooking/images/hidden-veg-tomato-pasta.jpg", alt: "A bowl of penne in smooth tomato and carrot sauce with grated cheese" },
+      { title: "Simple Sushi", band: "Ages 8–10", time: "30 minutes + cooling", tag: "No heat. Cooked chicken, cucumber and avocado rolls. No raw fish.", href: "/quests/ages-8-10/cooking/simple-sushi.html", img: "/quests/cooking/images/simple-sushi.jpg", alt: "Sushi rolls filled with cooked chicken, cucumber and avocado with soy sauce" },
+      { title: "Homemade Fish Fingers", band: "Ages 11–12", time: "30 minutes", tag: "Oven with adult. Flour, egg, breadcrumbs, three bowls, one golden coating.", href: "/quests/ages-11-12/cooking/homemade-fish-fingers.html", img: "/quests/cooking/images/homemade-fish-fingers.jpg", alt: "Golden fish fingers with ketchup and a lemon wedge" },
+      { title: "Cheesy Veg Muffins", band: "Ages 11–12", time: "35 minutes", tag: "Oven with adult. Savoury muffins with sweetcorn, carrot and cheese.", href: "/quests/ages-11-12/cooking/cheesy-veg-muffins.html", img: "/quests/cooking/images/cheesy-veg-muffins.jpg", alt: "Cheesy vegetable muffins with sweetcorn and carrot, one cut open" },
+      { title: "Spaghetti Bolognese", band: "Ages 11–12", time: "45 minutes", tag: "Hob with adult. The family classic: brown, stir and simmer. No rushing.", href: "/quests/ages-11-12/cooking/spaghetti-bolognese.html", img: "/quests/cooking/images/spaghetti-bolognese.jpg", alt: "A bowl of spaghetti Bolognese with beef mince sauce and Parmesan" },
+      { title: "Family Roast Chicken", band: "Ages 13–14", time: "1 hour 30 minutes", tag: "Oven with adult. Plan it, cook it, serve it. A whole roast dinner.", href: "/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html", img: "/quests/cooking/images/cook-a-family-meal-from-scratch.jpg", alt: "A roast chicken dinner with potatoes, carrots and green beans" },
+      { title: "Soda Bread from Start to Finish", band: "Ages 13–14", time: "45 minutes", tag: "Oven with adult. A proper loaf with no yeast and no waiting.", href: "/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html", img: "/quests/cooking/images/soda-bread-from-start-to-finish.jpg", alt: "A round loaf of soda bread with a cross on top, with butter" }
     ];
     (function() {
       var now = new Date();
       var start = new Date(now.getFullYear(), 0, 0);
       var dayOfYear = Math.floor((now - start) / 86400000);
       var dish = dishes[dayOfYear % dishes.length];
-      document.getElementById('dishTitle').textContent = "Dish of the Day — " + dish.title;
+      document.getElementById('dishTitle').textContent = "Dish of the Day: " + dish.title;
       document.getElementById('dishLink').href = dish.href;
       var photo = document.getElementById('dishPhoto');
       photo.src = dish.img; photo.alt = dish.alt;
       document.getElementById('dishSummary').textContent = dish.band + " · " + dish.time + " · " + dish.tag;
       document.getElementById('dishButton').href = dish.href;
+    })();
+
+    // Age-range filter: shows only the chosen age band; "All" shows all.
+    // No-JS fallback: all articles stay visible (the buttons do nothing).
+    (function() {
+      var buttons = document.querySelectorAll('.age-filter button');
+      var items = document.querySelectorAll('.quest-list-item');
+      buttons.forEach(function(button) {
+        button.addEventListener('click', function() {
+          var band = button.getAttribute('data-filter');
+          buttons.forEach(function(b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
+          items.forEach(function(item) {
+            item.style.display = (band === 'all' || item.getAttribute('data-band') === band) ? '' : 'none';
+          });
+        });
+      });
     })();
   </script>
 </body>

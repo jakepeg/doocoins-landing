@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Simple Sushi Quest for Kids (Ages 8\u201310)",
-  "description": "Little rice rolls with cooked chicken, cucumber and avocado \u2014 no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.",
+  "description": "Little rice rolls with cooked chicken, cucumber and avocado, no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.",
   "totalTime": "PT30M",
   "supply": [
     {
@@ -44,11 +44,11 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "200 g sushi rice"
+      "name": "200 g sushi rice (about 1 cup)"
     },
     {
       "@type": "HowToSupply",
-      "name": "250 ml cold water"
+      "name": "250 ml cold water (about 1 cup)"
     },
     {
       "@type": "HowToSupply",
@@ -63,12 +63,12 @@
     {
       "@type": "HowToStep",
       "name": "Step 1",
-      "text": "Cook the rice \u2014 grown-up only. A grown-up rinses the rice in cold water until the water runs clear, then cooks it in the 250 ml water with the lid on for 10 minutes on a low heat. Leave it to stand, lid on, for 10 more minutes."
+      "text": "Cook the rice, grown-up only. A grown-up rinses the rice in cold water until the water runs clear, then cooks it in the 250 ml water with the lid on for 10 minutes on a low heat. Leave it to stand, lid on, for 10 more minutes."
     },
     {
       "@type": "HowToStep",
       "name": "Step 2",
-      "text": "Season and cool the rice. Stir the vinegar, sugar and salt together, then a grown-up tips the hot rice into a wide bowl and folds the mixture through with a spoon. Spread the rice out and leave it until it is cool to touch \u2014 warm rice tears the seaweed."
+      "text": "Season and cool the rice. Stir the vinegar, sugar and salt together, then a grown-up tips the hot rice into a wide bowl and folds the mixture through with a spoon. Spread the rice out and leave it until it is cool to touch, warm rice tears the seaweed."
     },
     {
       "@type": "HowToStep",
@@ -78,7 +78,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Add the filling. Lay a line of chicken, cucumber and avocado across the middle of the rice. Do not overfill \u2014 a thin line rolls neatly, a fat line bursts out."
+      "text": "Add the filling. Lay a line of chicken, cucumber and avocado across the middle of the rice. Do not overfill. A thin line rolls neatly, a fat line bursts out."
     },
     {
       "@type": "HowToStep",
@@ -107,6 +107,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -116,7 +117,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -158,32 +160,32 @@
         <a href="/quests/ages-8-10/cooking/">Cooking</a>
       </nav>
       <h1>Simple Sushi Quest, Ages 8–10</h1>
-      <p>Little rice rolls with cooked chicken, cucumber and avocado — no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.</p>
+      <p>Little rice rolls with cooked chicken, cucumber and avocado, no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Little rice rolls with cooked chicken, cucumber and avocado — no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls. <strong>Time:</strong> about 30 minutes plus cooling. <strong>Serves:</strong> 4. <strong>Needs:</strong> sushi rice, nori sheets, cooked chicken, cucumber, avocado, a bamboo mat or clean tea towel</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 8–10</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 30 minutes plus cooling</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">30 minutes plus cooling</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Simple Sushi Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/simple-sushi.jpg" alt="Simple sushi rolls filled with cooked chicken, cucumber and avocado on a white plate with a small dish of soy sauce">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>Sticky rice, a dark green seaweed sheet and a filling you choose — then one firm roll and a sharp knife. This sushi uses cooked chicken, so there is no raw fish to worry about.</p>
+        <p>Sticky rice, a dark green seaweed sheet and a filling you choose, then one firm roll and a sharp knife. This sushi uses cooked chicken, so there is no raw fish to worry about.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -193,33 +195,33 @@
           <li>A small bowl of water for sticky fingers</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>200 g sushi rice</li>
-          <li>250 ml cold water</li>
-          <li>1 tbsp rice vinegar</li>
-          <li>1 tsp caster sugar</li>
-          <li>A pinch of salt</li>
-          <li>4 nori sheets</li>
-          <li>100 g cooked chicken, cut into thin strips</li>
-          <li>1/2 cucumber, cut into thin sticks</li>
-          <li>1 ripe avocado, sliced</li>
-          <li>Soy sauce, to dip</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="200" data-unit="g" data-cup="1.0000">200 g sushi rice (about <span class="cup-amount">1 cup</span>)</li>
+          <li data-amount="250" data-unit="ml" data-cup="1.0000">250 ml cold water (about <span class="cup-amount">1 cup</span>)</li>
+          <li data-amount="1" data-unit="tbsp">1 tbsp rice vinegar</li>
+          <li data-amount="1" data-unit="tsp">1 tsp caster sugar</li>
+          <li data-scale="no">A pinch of salt</li>
+          <li data-amount="4" data-unit="count">4 nori sheets</li>
+          <li data-amount="100" data-unit="g">100 g cooked chicken, cut into thin strips</li>
+          <li data-amount="0.5" data-unit="count">1/2 cucumber, cut into thin sticks</li>
+          <li data-amount="1" data-unit="count">1 ripe avocado, sliced</li>
+          <li data-scale="no">Soy sauce, to dip</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
-          <li><strong>Cook the rice — grown-up only.</strong> A grown-up rinses the rice in cold water until the water runs clear, then cooks it in the 250 ml water with the lid on for 10 minutes on a low heat. Leave it to stand, lid on, for 10 more minutes.</li>
-          <li><strong>Season and cool the rice.</strong> Stir the vinegar, sugar and salt together, then a grown-up tips the hot rice into a wide bowl and folds the mixture through with a spoon. Spread the rice out and leave it until it is cool to touch — warm rice tears the seaweed.</li>
+          <li><strong>Cook the rice, grown-up only.</strong> A grown-up rinses the rice in cold water until the water runs clear, then cooks it in the 250 ml water with the lid on for 10 minutes on a low heat. Leave it to stand, lid on, for 10 more minutes.</li>
+          <li><strong>Season and cool the rice.</strong> Stir the vinegar, sugar and salt together, then a grown-up tips the hot rice into a wide bowl and folds the mixture through with a spoon. Spread the rice out and leave it until it is cool to touch, warm rice tears the seaweed.</li>
           <li><strong>Lay out a sheet.</strong> Put a nori sheet shiny-side down on the mat. Wet your fingers and spread a quarter of the rice over it in a thin layer, leaving a 2 cm strip empty at the far edge.</li>
-          <li><strong>Add the filling.</strong> Lay a line of chicken, cucumber and avocado across the middle of the rice. Do not overfill — a thin line rolls neatly, a fat line bursts out.</li>
+          <li><strong>Add the filling.</strong> Lay a line of chicken, cucumber and avocado across the middle of the rice. Do not overfill. A thin line rolls neatly, a fat line bursts out.</li>
           <li><strong>Roll and cut.</strong> Lift the near edge of the mat and roll away from you, pressing gently as you go, and seal the empty strip with a dab of water. A grown-up cuts each roll into 6–8 pieces with a sharp, wet knife. Dip in soy sauce and eat the same day.</li>
         </ol>
 
         <h3>Allergy note</h3>
-        <p>Contains soya (soy sauce) and sesame may be present in some rice vinegar or soy sauce — check labels. The avocado and chicken are the fresh parts: keep the finished rolls chilled and eat them the same day.</p>
+        <p>Contains soya (soy sauce) and sesame may be present in some rice vinegar or soy sauce, check labels. The avocado and chicken are the fresh parts: keep the finished rolls chilled and eat them the same day.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up how sushi rice gets sticky, and what other cooked fillings people roll up in sushi.</p>
 
         <h3>Grown-up check-ins</h3>
@@ -228,18 +230,18 @@
           <li><strong>Tell me:</strong> tell me why the rice has to be cool before you spread it on the seaweed.</li>
         </ul>
 
-        <p><strong>Adult supervision:</strong> a grown-up cooks the rice and does all the cutting with the sharp knife. This recipe uses cooked chicken only — never use raw fish in a children's sushi quest. Keep finished rolls chilled and eat them the same day.</p>
+        <p><strong>Adult supervision:</strong> a grown-up cooks the rice and does all the cutting with the sharp knife. This recipe uses cooked chicken only. Never use raw fish in a children's sushi quest. Keep finished rolls chilled and eat them the same day.</p>
 
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -253,14 +255,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Simple Sushi Quest, Ages 8–10 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-8-10/cooking/simple-sushi.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Simple Sushi Quest, Ages 8–10 &middot; https://doo.co/quests/ages-8-10/cooking/simple-sushi.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -319,8 +320,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -328,9 +329,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Simple Sushi, Ages 8-10\n\nLittle rice rolls with cooked chicken, cucumber and avocado - no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.\n\nIngredients (serves 4): 200 g sushi rice; 250 ml water; 1 tbsp rice vinegar; 1 tsp caster sugar; pinch of salt; 4 nori sheets; 100 g cooked chicken; 1/2 cucumber; 1 avocado; soy sauce.\n\n1. A grown-up rinses and cooks the rice for 10 minutes, then stands for 10 minutes. 2. Fold in vinegar, sugar and salt; cool the rice. 3. Spread rice on a nori sheet, leaving a strip empty. 4. Add chicken, cucumber and avocado in a line. 5. Roll, seal with water; a grown-up cuts into 6-8 pieces. Eat the same day.\n\nGo further: ask a grown-up to look up how sushi rice gets sticky.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up cooks the rice and does the cutting. Cooked chicken only, never raw fish. Contains soya.";
+      return "Simple Sushi, Ages 8-10\n\nLittle rice rolls with cooked chicken, cucumber and avocado - no raw fish anywhere. In about 30 minutes, plus cooling time for the rice, your child spreads, fills and rolls.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up rinses and cooks the rice for 10 minutes, then stands for 10 minutes. 2. Fold in vinegar, sugar and salt; cool the rice. 3. Spread rice on a nori sheet, leaving a strip empty. 4. Add chicken, cucumber and avocado in a line. 5. Roll, seal with water; a grown-up cuts into 6-8 pieces. Eat the same day.\n\nLevel up: ask a grown-up to look up how sushi rice gets sticky.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up cooks the rice and does the cutting. Cooked chicken only, never raw fish. Contains soya.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

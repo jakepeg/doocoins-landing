@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Banana Pancakes Quest for Kids (Ages 8\u201310)",
-  "description": "Soft, sweet pancakes made from ripe bananas \u2014 no fancy kit needed. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.",
+  "description": "Soft, sweet pancakes made from ripe bananas, no fancy kit needed. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.",
   "totalTime": "PT20M",
   "supply": [
     {
@@ -52,7 +52,7 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "100 g self-raising flour"
+      "name": "100 g self-raising flour (about ¾ cup)"
     },
     {
       "@type": "HowToSupply",
@@ -63,7 +63,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 1",
-      "text": "Mash the bananas. Peel the bananas into the bowl and mash them with a fork until they are soft and mostly smooth \u2014 a few small lumps are fine."
+      "text": "Mash the bananas. Peel the bananas into the bowl and mash them with a fork until they are soft and mostly smooth, a few small lumps are fine."
     },
     {
       "@type": "HowToStep",
@@ -73,7 +73,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Heat the pan \u2014 grown-up only. A grown-up puts the pan on a medium heat and adds a small knob of butter or a teaspoon of oil. When the butter stops sizzling, the pan is ready."
+      "text": "Heat the pan, grown-up only. A grown-up puts the pan on a medium heat and adds a small knob of butter or a teaspoon of oil. When the butter stops sizzling, the pan is ready."
     },
     {
       "@type": "HowToStep",
@@ -107,6 +107,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -116,7 +117,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -158,32 +160,32 @@
         <a href="/quests/ages-8-10/cooking/">Cooking</a>
       </nav>
       <h1>Banana Pancakes Quest, Ages 8–10</h1>
-      <p>Soft, sweet pancakes made from ripe bananas — no fancy kit needed. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.</p>
+      <p>Soft, sweet pancakes made from ripe bananas, no fancy kit needed. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Soft, sweet pancakes made from ripe bananas — no fancy kit needed. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan. <strong>Time:</strong> about 20 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> ripe bananas, eggs, flour, milk, a frying pan and a spatula</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 8–10</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 20 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">20 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Banana Pancakes Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/banana-pancakes.jpg" alt="A stack of golden banana pancakes topped with sliced banana and honey on a white plate">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>Two spotty bananas, two eggs and a little flour — that is nearly the whole recipe. Your child mashes and mixes the batter, and learns the bubble trick that says a pancake is ready to flip.</p>
+        <p>Two spotty bananas, two eggs and a little flour, that is nearly the whole recipe. Your child mashes and mixes the batter, and learns the bubble trick that says a pancake is ready to flip.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -193,50 +195,51 @@
           <li>A spatula and a plate</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>2 ripe bananas (spotty is best)</li>
-          <li>2 eggs</li>
-          <li>100 g self-raising flour</li>
-          <li>100 ml milk</li>
-          <li>1 tsp baking powder</li>
-          <li>A little butter or oil for the pan</li>
-          <li>To serve: 1 extra banana, sliced, and honey</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="2" data-unit="count">2 ripe bananas (spotty is best)</li>
+          <li data-amount="2" data-unit="count">2 eggs</li>
+          <li data-amount="100" data-unit="g" data-cup="0.7500">100 g self-raising flour (about <span class="cup-amount">¾ cup</span>)</li>
+          <li data-amount="100" data-unit="ml">100 ml milk</li>
+          <li data-amount="1" data-unit="tsp">1 tsp baking powder</li>
+          <li data-scale="no">A little butter or oil for the pan</li>
+          <li data-amount="1" data-unit="count">To serve: 1 extra banana, sliced</li>
+          <li data-scale="no">To serve: honey</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
-          <li><strong>Mash the bananas.</strong> Peel the bananas into the bowl and mash them with a fork until they are soft and mostly smooth — a few small lumps are fine.</li>
+          <li><strong>Mash the bananas.</strong> Peel the bananas into the bowl and mash them with a fork until they are soft and mostly smooth, a few small lumps are fine.</li>
           <li><strong>Mix the batter.</strong> Crack the eggs into the bowl, add the milk and stir. Tip in the flour and baking powder and stir gently until just mixed. Thick batter makes thick pancakes; add a splash more milk if it will not pour.</li>
-          <li><strong>Heat the pan — grown-up only.</strong> A grown-up puts the pan on a medium heat and adds a small knob of butter or a teaspoon of oil. When the butter stops sizzling, the pan is ready.</li>
+          <li><strong>Heat the pan, grown-up only.</strong> A grown-up puts the pan on a medium heat and adds a small knob of butter or a teaspoon of oil. When the butter stops sizzling, the pan is ready.</li>
           <li><strong>Cook the first pancake.</strong> Spoon about 2 tablespoons of batter into the pan for each pancake and cook for 1–2 minutes, until bubbles appear on the top and the edges look set.</li>
           <li><strong>Flip and finish.</strong> Slide the spatula underneath and flip the pancake over in one quick movement. Cook for 1 more minute until golden on both sides. Stack the pancakes on a plate and serve with sliced banana and a drizzle of honey.</li>
         </ol>
 
         <h3>Allergy note</h3>
-        <p>Contains egg, milk and wheat/gluten (flour). Honey is in the serving suggestion — do not give honey to children under 1 year old.</p>
+        <p>Contains egg, milk and wheat/gluten (flour). Honey is in the serving suggestion. Do not give honey to children under 1 year old.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up what makes a pancake rise, and try the recipe again with blueberries stirred into the batter.</p>
 
         <h3>Grown-up check-ins</h3>
         <ul>
-          <li><strong>Show me:</strong> show me a pancake. How could you tell it was ready to flip?</li>
+          <li><strong>Show me:</strong> show me the bubbles on top of a pancake. How could you tell it was ready to flip?</li>
           <li><strong>Tell me:</strong> tell me what the bubbles on top were doing, and what would happen if you flipped too early.</li>
         </ul>
 
-        <p><strong>Adult supervision:</strong> a grown-up works the hot pan and does the flipping if your child is not confident. The pan and the pancakes stay hot — use oven gloves for the pan handle and keep hands away from the hob.</p>
+        <p><strong>Adult supervision:</strong> a grown-up works the hot pan and does the flipping if your child is not confident. The pan and the pancakes stay hot, use oven gloves for the pan handle and keep hands away from the hob.</p>
 
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -250,14 +253,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Banana Pancakes Quest, Ages 8–10 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-8-10/cooking/banana-pancakes.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Banana Pancakes Quest, Ages 8–10 &middot; https://doo.co/quests/ages-8-10/cooking/banana-pancakes.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -316,8 +318,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -325,9 +327,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Banana Pancakes, Ages 8-10\n\nSoft, sweet pancakes made from ripe bananas. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.\n\nIngredients (serves 4): 2 ripe bananas; 2 eggs; 100 g self-raising flour; 100 ml milk; 1 tsp baking powder; butter or oil; 1 extra banana and honey to serve.\n\n1. Mash the bananas. 2. Stir in eggs, milk, flour and baking powder. 3. A grown-up heats the pan with butter or oil. 4. Cook spoonfuls for 1-2 minutes until bubbles appear. 5. Flip, cook 1 more minute, serve with banana and honey.\n\nGo further: ask a grown-up to look up what makes a pancake rise.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up works the hot pan. Contains egg, milk and wheat.";
+      return "Banana Pancakes, Ages 8-10\n\nSoft, sweet pancakes made from ripe bananas. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. Mash the bananas. 2. Stir in eggs, milk, flour and baking powder. 3. A grown-up heats the pan with butter or oil. 4. Cook spoonfuls for 1-2 minutes until bubbles appear. 5. Flip, cook 1 more minute, serve with banana and honey.\n\nLevel up: ask a grown-up to look up what makes a pancake rise.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up works the hot pan. Contains egg, milk and wheat.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

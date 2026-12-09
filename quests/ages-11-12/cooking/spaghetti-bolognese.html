@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Spaghetti Bolognese Quest for Kids (Ages 11\u201312)",
-  "description": "The family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers \u2014 and learns why good sauce cannot be rushed.",
+  "description": "The family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers, and learns why good sauce cannot be rushed.",
   "totalTime": "PT45M",
   "supply": [
     {
@@ -78,7 +78,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Cook the spaghetti. While the sauce simmers, a grown-up boils a large pan of salted water and cooks the spaghetti following the packet time \u2014 usually 10\u201311 minutes \u2014 until just soft."
+      "text": "Cook the spaghetti. While the sauce simmers, a grown-up boils a large pan of salted water and cooks the spaghetti following the packet time, usually 10\u201311 minutes, until just soft."
     },
     {
       "@type": "HowToStep",
@@ -107,6 +107,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -116,7 +117,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -158,30 +160,30 @@
         <a href="/quests/ages-11-12/cooking/">Cooking</a>
       </nav>
       <h1>Spaghetti Bolognese Quest, Ages 11–12</h1>
-      <p>The family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers — and learns why good sauce cannot be rushed.</p>
+      <p>The family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers, and learns why good sauce cannot be rushed.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> The family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers — and learns why good sauce cannot be rushed. <strong>Time:</strong> about 45 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> beef mince, onion, carrots, chopped tomatoes, spaghetti, a large pan and a saucepan</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 11–12</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 45 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">45 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Spaghetti Bolognese Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/spaghetti-bolognese.jpg" alt="A bowl of spaghetti Bolognese topped with beef mince tomato sauce and grated Parmesan">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
         <p>Bolognese is a patience dish: brown the mince properly, then let the sauce bubble gently until it turns rich and thick. Your child does the stirring; the clock does the magic.</p>
 
@@ -193,17 +195,17 @@
           <li>A colander</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>400 g beef mince</li>
-          <li>1 onion, peeled and finely chopped</li>
-          <li>2 carrots, peeled and finely chopped</li>
-          <li>2 garlic cloves, crushed</li>
-          <li>400 g tin chopped tomatoes</li>
-          <li>1 tbsp tomato purée</li>
-          <li>1 tsp dried oregano</li>
-          <li>300 g spaghetti</li>
-          <li>30 g Parmesan, grated, to serve</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="400" data-unit="g">400 g beef mince</li>
+          <li data-amount="1" data-unit="count">1 onion, peeled and finely chopped</li>
+          <li data-amount="2" data-unit="count">2 carrots, peeled and finely chopped</li>
+          <li data-amount="2" data-unit="count">2 garlic cloves, crushed</li>
+          <li data-amount="400" data-unit="g">400 g chopped tomatoes (tinned)</li>
+          <li data-amount="1" data-unit="tbsp">1 tbsp tomato purée</li>
+          <li data-amount="1" data-unit="tsp">1 tsp dried oregano</li>
+          <li data-amount="300" data-unit="g">300 g spaghetti</li>
+          <li data-amount="30" data-unit="g" data-cup="0.3333">30 g Parmesan, grated, to serve (about <span class="cup-amount">⅓ cup</span>)</li>
         </ul>
 
         <h3>What to do</h3>
@@ -211,15 +213,15 @@
           <li><strong>Brown the mince.</strong> A grown-up heats the large pan on a medium-high heat. Add the mince and break it up with the wooden spoon. Cook for 5–6 minutes, stirring, until it is browned all over with no pink bits left. If a lot of fat collects, a grown-up spoons it off.</li>
           <li><strong>Add the vegetables.</strong> Stir in the onion, carrots and garlic and cook for 5 more minutes, until the onion softens. Your child can stir, keeping hands away from the pan edge.</li>
           <li><strong>Build the sauce.</strong> Stir in the chopped tomatoes, tomato purée and oregano. Bring it to a gentle bubble, then turn the heat down low, put the lid on and simmer for 25–30 minutes, stirring now and then. The sauce should thicken and turn a deep red.</li>
-          <li><strong>Cook the spaghetti.</strong> While the sauce simmers, a grown-up boils a large pan of salted water and cooks the spaghetti following the packet time — usually 10–11 minutes — until just soft.</li>
+          <li><strong>Cook the spaghetti.</strong> While the sauce simmers, a grown-up boils a large pan of salted water and cooks the spaghetti following the packet time, usually 10–11 minutes, until just soft.</li>
           <li><strong>Serve.</strong> A grown-up drains the spaghetti in the colander and divides it between bowls. Spoon the Bolognese sauce over the top and finish with grated Parmesan.</li>
         </ol>
 
         <h3>Allergy note</h3>
         <p>Contains wheat/gluten (spaghetti) and milk (Parmesan). Use gluten-free spaghetti and leave out the Parmesan if your family needs to.</p>
 
-        <h3>Go further</h3>
-        <p>Ask a grown-up to look up where Bolognese sauce comes from, and what people in Bologna traditionally serve it with — it is not always spaghetti.</p>
+        <h3>Level up</h3>
+        <p>Ask a grown-up to look up where Bolognese sauce comes from, and what people in Bologna traditionally serve it with, it is not always spaghetti.</p>
 
         <h3>Grown-up check-ins</h3>
         <ul>
@@ -227,18 +229,18 @@
           <li><strong>Tell me:</strong> tell me why we browned the mince before adding the tomatoes, instead of putting everything in at once.</li>
         </ul>
 
-        <p><strong>Adult supervision:</strong> a grown-up handles the hob, the hot pans and the draining. Beef mince must be cooked all the way through — browned, with no pink bits, and piping hot. Drain pasta away from your body and keep hands clear of steam.</p>
+        <p><strong>Adult supervision:</strong> a grown-up handles the hob, the hot pans and the draining. Beef mince must be cooked all the way through, browned, with no pink bits, and piping hot. Drain pasta away from your body and keep hands clear of steam.</p>
 
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -252,14 +254,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Spaghetti Bolognese Quest, Ages 11–12 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-11-12/cooking/spaghetti-bolognese.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Spaghetti Bolognese Quest, Ages 11–12 &middot; https://doo.co/quests/ages-11-12/cooking/spaghetti-bolognese.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -318,8 +319,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -327,9 +328,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Spaghetti Bolognese, Ages 11-12\n\nThe family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers - and learns why good sauce cannot be rushed.\n\nIngredients (serves 4): 400 g beef mince; 1 onion; 2 carrots; 2 garlic cloves; 400 g chopped tomatoes; 1 tbsp tomato puree; 1 tsp dried oregano; 300 g spaghetti; 30 g Parmesan.\n\n1. A grown-up browns the mince 5-6 minutes until no pink bits remain. 2. Add onion, carrots and garlic; cook 5 minutes. 3. Add tomatoes, puree and oregano; simmer 25-30 minutes. 4. Cook the spaghetti. 5. Drain, serve with sauce and Parmesan.\n\nGo further: ask a grown-up to look up where Bolognese sauce comes from.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the hob and draining. Mince must be cooked through, no pink bits. Contains wheat and milk.";
+      return "Spaghetti Bolognese, Ages 11-12\n\nThe family classic: rich beef and tomato sauce over spaghetti. In about 45 minutes your child browns, stirs and simmers - and learns why good sauce cannot be rushed.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up browns the mince 5-6 minutes until no pink bits remain. 2. Add onion, carrots and garlic; cook 5 minutes. 3. Add tomatoes, puree and oregano; simmer 25-30 minutes. 4. Cook the spaghetti. 5. Drain, serve with sauce and Parmesan.\n\nLevel up: ask a grown-up to look up where Bolognese sauce comes from.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the hob and draining. Mince must be cooked through, no pink bits. Contains wheat and milk.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

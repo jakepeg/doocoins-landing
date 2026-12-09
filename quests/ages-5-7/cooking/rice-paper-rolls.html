@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Rice Paper Rolls Quest for Kids (Ages 5\u20137)",
-  "description": "Soft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls \u2014 no cooking, just clever folding.",
+  "description": "Soft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls, no cooking, just clever folding.",
   "totalTime": "PT25M",
   "supply": [
     {
@@ -64,17 +64,17 @@
     {
       "@type": "HowToStep",
       "name": "Step 2",
-      "text": "Mix the dip. Stir the peanut butter, soy sauce and warm water together in a small bowl until it is smooth and runny. Taste it \u2014 add a little more water if it is too thick to dip."
+      "text": "Mix the dip. Stir the peanut butter, soy sauce and warm water together in a small bowl until it is smooth and runny. Taste it. Add a little more water if it is too thick to dip."
     },
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Dip the paper. Fill the shallow dish with warm water \u2014 warm, not hot. Dip one rice paper round in for about 10 seconds, until it feels soft and floppy, then lay it flat on the damp tea towel."
+      "text": "Dip the paper. Fill the shallow dish with warm water, warm, not hot. Dip one rice paper round in for about 10 seconds, until it feels soft and floppy, then lay it flat on the damp tea towel."
     },
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Fill the roll. Put a small pile of noodles, carrot, cucumber, tofu and lettuce across the middle of the paper, leaving space at the edges. Less is more \u2014 too much filling makes rolling hard."
+      "text": "Fill the roll. Put a small pile of noodles, carrot, cucumber, tofu and lettuce across the middle of the paper, leaving space at the edges. Less is more. Too much filling makes rolling hard."
     },
     {
       "@type": "HowToStep",
@@ -103,6 +103,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -112,7 +113,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -154,32 +156,32 @@
         <a href="/quests/ages-5-7/cooking/">Cooking</a>
       </nav>
       <h1>Rice Paper Rolls Quest, Ages 5–7</h1>
-      <p>Soft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls — no cooking, just clever folding.</p>
+      <p>Soft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls, no cooking, just clever folding.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Soft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls — no cooking, just clever folding. <strong>Time:</strong> about 25 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> rice paper rounds, rice noodles, carrot, cucumber, tofu, lettuce, a shallow dish of warm water</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 5–7</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 25 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">25 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Rice Paper Rolls Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/rice-paper-rolls.jpg" alt="Fresh rice paper rolls filled with carrot, cucumber, lettuce, noodles and tofu, with a bowl of peanut dipping sauce">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>You can see the rainbow through the wrapper. Your child dips a stiff rice paper round in warm water, fills it with crunchy vegetables and soft tofu, and rolls it into a parcel to dip and eat.</p>
+        <p>You can see the rainbow through the wrapper. Your child softens a rice paper round in warm water, fills it with crunchy vegetables and soft tofu, and rolls it into a parcel to dip and eat.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -188,36 +190,38 @@
           <li>A plate to serve on</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>8 rice paper rounds</li>
-          <li>50 g thin rice noodles</li>
-          <li>1 carrot, cut into thin sticks</li>
-          <li>1/2 cucumber, cut into thin sticks</li>
-          <li>100 g firm tofu, cut into thin sticks</li>
-          <li>4 lettuce leaves, torn</li>
-          <li>For the dip: 3 tbsp smooth peanut butter, 1 tbsp soy sauce, 2 tbsp warm water</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="8" data-unit="count">8 rice paper rounds</li>
+          <li data-amount="50" data-unit="g">50 g thin rice noodles</li>
+          <li data-amount="1" data-unit="count">1 carrot, cut into thin sticks</li>
+          <li data-amount="0.5" data-unit="count">1/2 cucumber, cut into thin sticks</li>
+          <li data-amount="100" data-unit="g">100 g firm tofu, cut into thin sticks</li>
+          <li data-amount="4" data-unit="count">4 lettuce leaves, torn</li>
+          <li data-amount="3" data-unit="tbsp">3 tbsp smooth peanut butter (for the dip)</li>
+          <li data-amount="1" data-unit="tbsp">1 tbsp soy sauce (for the dip)</li>
+          <li data-amount="2" data-unit="tbsp">2 tbsp warm water (for the dip)</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
           <li><strong>Soften the noodles.</strong> A grown-up pours boiling water over the rice noodles in a bowl and leaves them for 4 minutes, then drains them and lets them cool. Your child can snip the cooled noodles shorter with clean kitchen scissors.</li>
-          <li><strong>Mix the dip.</strong> Stir the peanut butter, soy sauce and warm water together in a small bowl until it is smooth and runny. Taste it — add a little more water if it is too thick to dip.</li>
-          <li><strong>Dip the paper.</strong> Fill the shallow dish with warm water — warm, not hot. Dip one rice paper round in for about 10 seconds, until it feels soft and floppy, then lay it flat on the damp tea towel.</li>
-          <li><strong>Fill the roll.</strong> Put a small pile of noodles, carrot, cucumber, tofu and lettuce across the middle of the paper, leaving space at the edges. Less is more — too much filling makes rolling hard.</li>
+          <li><strong>Mix the dip.</strong> Stir the peanut butter, soy sauce and warm water together in a small bowl until it is smooth and runny. Taste it. Add a little more water if it is too thick to dip.</li>
+          <li><strong>Dip the paper.</strong> Fill the shallow dish with warm water, warm, not hot. Dip one rice paper round in for about 10 seconds, until it feels soft and floppy, then lay it flat on the damp tea towel.</li>
+          <li><strong>Fill the roll.</strong> Put a small pile of noodles, carrot, cucumber, tofu and lettuce across the middle of the paper, leaving space at the edges. Less is more. Too much filling makes rolling hard.</li>
           <li><strong>Roll it up.</strong> Fold the bottom edge over the filling, fold in the two sides, then roll it up firmly like a sleeping bag. Eat it straight away, dipped in the peanut sauce.</li>
         </ol>
 
         <h3>Allergy note</h3>
-        <p>Contains peanuts (peanut butter dip), soya (soy sauce and tofu) and sesame may be present in some rice paper or soy sauce — check labels. If anyone in the family has a peanut allergy, use sweet chilli sauce for dipping instead and skip the peanut dip entirely.</p>
+        <p>Contains peanuts (peanut butter dip), soya (soy sauce and tofu) and sesame may be present in some rice paper or soy sauce, check labels. If anyone in the family has a peanut allergy, use sweet chilli sauce for dipping instead and skip the peanut dip entirely.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up where rice paper rolls are a popular food, and what else people roll up in them.</p>
 
         <h3>Grown-up check-ins</h3>
         <ul>
           <li><strong>Show me:</strong> show me your best roll. What can you see through the wrapper?</li>
-          <li><strong>Tell me:</strong> tell me which part was trickiest — dipping, filling or rolling — and what you would do differently next time.</li>
+          <li><strong>Tell me:</strong> tell me which part was trickiest, dipping, filling or rolling, and what you would do differently next time.</li>
         </ul>
 
         <p><strong>Adult supervision:</strong> a grown-up pours the boiling water for the noodles and checks the dipping water is warm, not hot. A grown-up cuts the carrot, cucumber and tofu into sticks. Eat the rolls soon after making them.</p>
@@ -225,13 +229,13 @@
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -245,14 +249,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Rice Paper Rolls Quest, Ages 5–7 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-5-7/cooking/rice-paper-rolls.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Rice Paper Rolls Quest, Ages 5–7 &middot; https://doo.co/quests/ages-5-7/cooking/rice-paper-rolls.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -311,8 +314,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -320,9 +323,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Rice Paper Rolls, Ages 5-7\n\nSoft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls - no cooking, just clever folding.\n\nIngredients (serves 4): 8 rice paper rounds; 50 g rice noodles; 1 carrot; 1/2 cucumber; 100 g firm tofu; 4 lettuce leaves; peanut dip: 3 tbsp peanut butter, 1 tbsp soy sauce, 2 tbsp warm water.\n\n1. A grown-up softens the noodles in boiling water for 4 minutes, then drains and cools. 2. Mix the dip. 3. Dip one rice paper round in warm water for 10 seconds. 4. Fill with noodles, carrot, cucumber, tofu and lettuce. 5. Fold and roll firmly, then dip and eat.\n\nGo further: ask a grown-up to look up where rice paper rolls are a popular food.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up pours boiling water and checks the dipping water is warm, not hot. Contains peanuts and soya - use sweet chilli dip instead if there is a peanut allergy.";
+      return "Rice Paper Rolls, Ages 5-7\n\nSoft, see-through rolls filled with crunchy vegetables and tofu. In about 25 minutes your child dips, fills and rolls - no cooking, just clever folding.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up softens the noodles in boiling water for 4 minutes, then drains and cools. 2. Mix the dip. 3. Dip one rice paper round in warm water for 10 seconds. 4. Fill with noodles, carrot, cucumber, tofu and lettuce. 5. Fold and roll firmly, then dip and eat.\n\nLevel up: ask a grown-up to look up where rice paper rolls are a popular food.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up pours boiling water and checks the dipping water is warm, not hot. Contains peanuts and soya - use sweet chilli dip instead if there is a peanut allergy.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

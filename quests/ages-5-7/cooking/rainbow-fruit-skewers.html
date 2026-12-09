@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Rainbow Fruit Skewers Quest for Kids (Ages 5\u20137)",
-  "description": "Rainbow fruit on sticks \u2014 no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.",
+  "description": "Rainbow fruit on sticks, no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.",
   "totalTime": "PT20M",
   "supply": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "150 g strawberries"
+      "name": "150 g strawberries (about 1 cup)"
     },
     {
       "@type": "HowToSupply",
@@ -52,7 +52,7 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "150 g pineapple chunks (fresh or tinned in juice, drained)"
+      "name": "150 g pineapple chunks (about 1 cup), fresh or tinned in juice, drained"
     },
     {
       "@type": "HowToSupply",
@@ -73,7 +73,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Cut with a grown-up. A grown-up cuts the strawberries in half, slices the satsumas into segments and cuts the kiwis into chunks. Grapes are cut in half lengthways \u2014 whole grapes are a choking risk for young children."
+      "text": "Cut with a grown-up. A grown-up cuts the strawberries in half, slices the satsumas into segments and cuts the kiwis into chunks. Grapes are cut in half lengthways, whole grapes are a choking risk for young children."
     },
     {
       "@type": "HowToStep",
@@ -107,6 +107,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -116,7 +117,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -158,32 +160,32 @@
         <a href="/quests/ages-5-7/cooking/">Cooking</a>
       </nav>
       <h1>Rainbow Fruit Skewers Quest, Ages 5–7</h1>
-      <p>Rainbow fruit on sticks — no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.</p>
+      <p>Rainbow fruit on sticks, no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Rainbow fruit on sticks — no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow. <strong>Time:</strong> about 20 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> fruit, wooden skewers, a chopping board and a bowl</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 5–7</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 20 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">20 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Rainbow Fruit Skewers Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate: strawberries, orange segments, pineapple, kiwi, blueberries and grapes threaded in rainbow order">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>Red, orange, yellow, green, blue and purple — on one stick. Your child builds a rainbow they can eat, learning the order of the colours as they thread each piece.</p>
+        <p>Red, orange, yellow, green, blue and purple, on one stick. Your child builds a rainbow they can eat, learning the order of the colours as they thread each piece.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -193,29 +195,29 @@
           <li>A plate to serve on</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>150 g strawberries</li>
-          <li>2 satsumas, peeled</li>
-          <li>150 g pineapple chunks (fresh or tinned in juice, drained)</li>
-          <li>2 kiwis, peeled</li>
-          <li>100 g blueberries</li>
-          <li>100 g red grapes, cut in half lengthways</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="150" data-unit="g" data-cup="1.0000">150 g strawberries (about <span class="cup-amount">1 cup</span>)</li>
+          <li data-amount="2" data-unit="count">2 satsumas, peeled</li>
+          <li data-amount="150" data-unit="g" data-cup="1.0000">150 g pineapple chunks (about <span class="cup-amount">1 cup</span>), fresh or tinned in juice, drained</li>
+          <li data-amount="2" data-unit="count">2 kiwis, peeled</li>
+          <li data-amount="100" data-unit="g" data-cup="0.6667">100 g blueberries (about <span class="cup-amount">⅔ cup</span>)</li>
+          <li data-amount="100" data-unit="g" data-cup="0.6667">100 g red grapes (about <span class="cup-amount">⅔ cup</span>), cut in half lengthways</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
           <li><strong>Wash the fruit.</strong> Put all the fruit in a bowl, cover with cold water, swish it around and drain it. Pat dry with a clean tea towel.</li>
           <li><strong>Sort a rainbow.</strong> Ask your child to lay the fruit out in colour order: red strawberries, orange satsumas, yellow pineapple, green kiwi, blue blueberries and purple grapes.</li>
-          <li><strong>Cut with a grown-up.</strong> A grown-up cuts the strawberries in half, slices the satsumas into segments and cuts the kiwis into chunks. Grapes are cut in half lengthways — whole grapes are a choking risk for young children.</li>
+          <li><strong>Cut with a grown-up.</strong> A grown-up cuts the strawberries in half, slices the satsumas into segments and cuts the kiwis into chunks. Grapes are cut in half lengthways, whole grapes are a choking risk for young children.</li>
           <li><strong>Thread the rainbow.</strong> Push one piece of each fruit onto a skewer in rainbow order, red first and purple last. The pointed end stays pointing away from your child.</li>
           <li><strong>Make four skewers.</strong> Repeat until you have one skewer each. Hold the skewer by the blunt end and eat the rainbow, one colour at a time.</li>
         </ol>
 
         <h3>Allergy note</h3>
-        <p>No main allergens in the fruit itself. Check for fruit allergies in your family first, and cut grapes in half lengthways — whole grapes can choke young children.</p>
+        <p>No main allergens in the fruit itself. Check for fruit allergies in your family first, and cut grapes in half lengthways, whole grapes can choke young children.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up why a rainbow has those colours, and name one more fruit for each colour.</p>
 
         <h3>Grown-up check-ins</h3>
@@ -229,13 +231,13 @@
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -249,14 +251,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Rainbow Fruit Skewers Quest, Ages 5–7 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-5-7/cooking/rainbow-fruit-skewers.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Rainbow Fruit Skewers Quest, Ages 5–7 &middot; https://doo.co/quests/ages-5-7/cooking/rainbow-fruit-skewers.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
           <a href="../../ages-5-7/cooking/rice-paper-rolls.html">Rice Paper Rolls</a>
@@ -315,8 +316,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -324,9 +325,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Rainbow Fruit Skewers, Ages 5-7\n\nRainbow fruit on sticks - no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.\n\nYou will need: 4 wooden skewers; a chopping board; a bowl; a plate.\n\nIngredients (serves 4): 150 g strawberries; 2 satsumas; 150 g pineapple chunks; 2 kiwis; 100 g blueberries; 100 g red grapes, halved lengthways.\n\n1. Wash the fruit in cold water and pat dry. 2. Sort the fruit in rainbow colour order. 3. A grown-up cuts the fruit; grapes are halved lengthways. 4. Thread one piece of each fruit onto a skewer, red first, purple last. 5. Make four skewers and eat the rainbow.\n\nGo further: ask a grown-up to look up why a rainbow has those colours.\n\nGrown-up check-ins: Show me your skewer - name the colours in order. Tell me which fruit was your favourite.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up does all the cutting. No heat. Cut grapes in half lengthways.";
+      return "Rainbow Fruit Skewers, Ages 5-7\n\nRainbow fruit on sticks - no cooking at all. In about 20 minutes your child washes, sorts and threads fruit in rainbow order, then eats a rainbow.\n\n" + "You will need: 4 wooden skewers; a chopping board; a bowl; a plate.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. Wash the fruit in cold water and pat dry. 2. Sort the fruit in rainbow colour order. 3. A grown-up cuts the fruit; grapes are halved lengthways. 4. Thread one piece of each fruit onto a skewer, red first, purple last. 5. Make four skewers and eat the rainbow.\n\nLevel up: ask a grown-up to look up why a rainbow has those colours.\n\nGrown-up check-ins: Show me your skewer - name the colours in order. Tell me which fruit was your favourite.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up does all the cutting. No heat. Cut grapes in half lengthways.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

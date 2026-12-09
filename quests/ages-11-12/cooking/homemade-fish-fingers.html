@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Homemade Fish Fingers Quest for Kids (Ages 11\u201312)",
-  "description": "Crisp, golden fish fingers made from real fish \u2014 no freezer bag needed. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.",
+  "description": "Crisp, golden fish fingers made from real fish, no freezer bag needed. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.",
   "totalTime": "PT30M",
   "supply": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "50 g plain flour"
+      "name": "50 g plain flour (about ⅓ cup)"
     },
     {
       "@type": "HowToSupply",
@@ -52,14 +52,14 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "75 g dried breadcrumbs"
+      "name": "75 g dried breadcrumbs (about ¾ cup)"
     }
   ],
   "step": [
     {
       "@type": "HowToStep",
       "name": "Step 1",
-      "text": "Heat the oven. A grown-up heats the oven to 200\u00b0C (Gas Mark 6) and lines the baking tray with baking paper."
+      "text": "Heat the oven. A grown-up heats the oven to 200\u00b0C / 400\u00b0F (Gas Mark 6) and lines the baking tray with baking paper."
     },
     {
       "@type": "HowToStep",
@@ -69,7 +69,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Set up three bowls. Put the flour in one bowl, the beaten egg in the second and the breadcrumbs in the third. Line them up in that order \u2014 flour, egg, breadcrumbs."
+      "text": "Set up three bowls. Put the flour in one bowl, the beaten egg in the second and the breadcrumbs in the third. Line them up in that order, flour, egg, breadcrumbs."
     },
     {
       "@type": "HowToStep",
@@ -79,7 +79,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 5",
-      "text": "Bake \u2014 grown-up only. A grown-up puts the tray in the oven for 12\u201315 minutes, turning the fingers over halfway, until the coating is golden and crisp and the fish inside is white and flaky all the way through, with no see-through or pink bits. Serve with lemon wedges and ketchup."
+      "text": "Bake, grown-up only. A grown-up puts the tray in the oven for 12\u201315 minutes, turning the fingers over halfway, until the coating is golden and crisp and the fish inside is white and flaky all the way through, with no see-through or pink bits. Serve with lemon wedges and ketchup."
     }
   ]
 }
@@ -103,6 +103,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -112,7 +113,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -154,32 +156,32 @@
         <a href="/quests/ages-11-12/cooking/">Cooking</a>
       </nav>
       <h1>Homemade Fish Fingers Quest, Ages 11–12</h1>
-      <p>Crisp, golden fish fingers made from real fish — no freezer bag needed. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.</p>
+      <p>Crisp, golden fish fingers made from real fish, no freezer bag needed. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Crisp, golden fish fingers made from real fish — no freezer bag needed. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven. <strong>Time:</strong> about 30 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> white fish, flour, egg, breadcrumbs, a baking tray and a lemon</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 11–12</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 30 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">30 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Homemade Fish Fingers Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/homemade-fish-fingers.jpg" alt="Homemade golden fish fingers on a white plate with a small pot of ketchup and a lemon wedge">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>Flour, egg, breadcrumbs — three bowls, one golden coating. Your child turns plain fish into crunchy fingers, and learns how to tell when fish is properly cooked through.</p>
+        <p>Flour, egg, breadcrumbs. Three bowls, one golden coating. Your child turns plain fish into crunchy fingers, and learns how to tell when fish is properly cooked through.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -188,29 +190,29 @@
           <li>A chopping board and knife</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>400 g skinless cod or haddock fillets</li>
-          <li>50 g plain flour</li>
-          <li>1 egg, beaten</li>
-          <li>75 g dried breadcrumbs</li>
-          <li>1 lemon, cut into wedges</li>
-          <li>Tomato ketchup, to serve</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="400" data-unit="g">400 g skinless cod or haddock fillets</li>
+          <li data-amount="50" data-unit="g" data-cup="0.3333">50 g plain flour (about <span class="cup-amount">⅓ cup</span>)</li>
+          <li data-amount="1" data-unit="count">1 egg, beaten</li>
+          <li data-amount="75" data-unit="g" data-cup="0.7500">75 g dried breadcrumbs (about <span class="cup-amount">¾ cup</span>)</li>
+          <li data-amount="1" data-unit="count">1 lemon, cut into wedges</li>
+          <li data-scale="no">Tomato ketchup, to serve</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
-          <li><strong>Heat the oven.</strong> A grown-up heats the oven to 200°C (Gas Mark 6) and lines the baking tray with baking paper.</li>
+          <li><strong>Heat the oven.</strong> A grown-up heats the oven to 200°C / 400°F (Gas Mark 6) and lines the baking tray with baking paper.</li>
           <li><strong>Cut the fish.</strong> A grown-up cuts the fish into finger-shaped strips, about 2 cm wide. Check for any small bones as you go and take them out.</li>
-          <li><strong>Set up three bowls.</strong> Put the flour in one bowl, the beaten egg in the second and the breadcrumbs in the third. Line them up in that order — flour, egg, breadcrumbs.</li>
+          <li><strong>Set up three bowls.</strong> Put the flour in one bowl, the beaten egg in the second and the breadcrumbs in the third. Line them up in that order, flour, egg, breadcrumbs.</li>
           <li><strong>Coat each finger.</strong> Dip a fish strip in the flour and shake off the extra, then dip it in the egg, then roll it in the breadcrumbs until it is covered all over. Lay it on the tray and repeat. Wash your hands after handling raw fish and egg.</li>
-          <li><strong>Bake — grown-up only.</strong> A grown-up puts the tray in the oven for 12–15 minutes, turning the fingers over halfway, until the coating is golden and crisp and the fish inside is white and flaky all the way through, with no see-through or pink bits. Serve with lemon wedges and ketchup.</li>
+          <li><strong>Bake, grown-up only.</strong> A grown-up puts the tray in the oven for 12–15 minutes, turning the fingers over halfway, until the coating is golden and crisp and the fish inside is white and flaky all the way through, with no see-through or pink bits. Serve with lemon wedges and ketchup.</li>
         </ol>
 
         <h3>Allergy note</h3>
         <p>Contains fish, wheat/gluten (flour and breadcrumbs) and egg. Use gluten-free flour and breadcrumbs if your family needs them.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up which fish are caught near the UK, and which ones are a good choice to eat.</p>
 
         <h3>Grown-up check-ins</h3>
@@ -219,18 +221,18 @@
           <li><strong>Tell me:</strong> tell me why we wash our hands after touching raw fish and egg, but not after touching the breadcrumbs.</li>
         </ul>
 
-        <p><strong>Adult supervision:</strong> a grown-up cuts the fish and handles the oven. Wash hands well after touching raw fish and egg, and do not let raw fish touch food that is ready to eat. Fish must be cooked all the way through — white and flaky, with no see-through bits. If in doubt, ask a grown-up to cut the thickest finger open and check.</p>
+        <p><strong>Adult supervision:</strong> a grown-up cuts the fish and handles the oven. Wash hands well after touching raw fish and egg, and do not let raw fish touch food that is ready to eat. Fish must be cooked all the way through, white and flaky, with no see-through bits. If in doubt, ask a grown-up to cut the thickest finger open and check.</p>
 
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -244,14 +246,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Homemade Fish Fingers Quest, Ages 11–12 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-11-12/cooking/homemade-fish-fingers.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Homemade Fish Fingers Quest, Ages 11–12 &middot; https://doo.co/quests/ages-11-12/cooking/homemade-fish-fingers.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -310,8 +311,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -319,9 +320,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Homemade Fish Fingers, Ages 11-12\n\nCrisp, golden fish fingers made from real fish. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.\n\nIngredients (serves 4): 400 g skinless cod or haddock; 50 g plain flour; 1 egg; 75 g breadcrumbs; 1 lemon; ketchup.\n\n1. A grown-up heats the oven to 200C (Gas Mark 6). 2. A grown-up cuts the fish into strips. 3. Set out flour, egg and breadcrumbs in three bowls. 4. Coat each strip: flour, egg, breadcrumbs. Wash hands. 5. A grown-up bakes 12-15 minutes, turning halfway, until golden and the fish is white and flaky all through.\n\nGo further: ask a grown-up to look up which fish are caught near the UK.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up cuts the fish and handles the oven. Wash hands after raw fish and egg. Contains fish, wheat and egg.";
+      return "Homemade Fish Fingers, Ages 11-12\n\nCrisp, golden fish fingers made from real fish. In about 30 minutes your child dips, coats and lines them up, while a grown-up handles the oven.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up heats the oven to 200°C / 400°F (Gas Mark 6). 2. A grown-up cuts the fish into strips. 3. Set out flour, egg and breadcrumbs in three bowls. 4. Coat each strip: flour, egg, breadcrumbs. Wash hands. 5. A grown-up bakes 12-15 minutes, turning halfway, until golden and the fish is white and flaky all through.\n\nLevel up: ask a grown-up to look up which fish are caught near the UK.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up cuts the fish and handles the oven. Wash hands after raw fish and egg. Contains fish, wheat and egg.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

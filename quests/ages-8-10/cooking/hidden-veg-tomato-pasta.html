@@ -23,7 +23,7 @@
   "@context": "https://schema.org",
   "@type": "HowTo",
   "name": "Hidden-Veg Tomato Pasta Quest for Kids (Ages 8\u201310)",
-  "description": "Pasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends \u2014 and the vegetables disappear.",
+  "description": "Pasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends, and the vegetables disappear.",
   "totalTime": "PT30M",
   "supply": [
     {
@@ -44,11 +44,11 @@
     },
     {
       "@type": "HowToSupply",
-      "name": "300 g penne"
+      "name": "300 g penne (about 3 cups)"
     },
     {
       "@type": "HowToSupply",
-      "name": "400 g tin chopped tomatoes"
+      "name": "400 g chopped tomatoes (tinned)"
     },
     {
       "@type": "HowToSupply",
@@ -73,12 +73,12 @@
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Cook the pasta. While the sauce simmers, a grown-up boils a large pan of water and cooks the penne following the packet time \u2014 usually 10\u201311 minutes \u2014 until just soft."
+      "text": "Cook the pasta. While the sauce simmers, a grown-up boils a large pan of water and cooks the penne following the packet time, usually 10\u201311 minutes, until just soft."
     },
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Blend the sauce \u2014 grown-up only. A grown-up takes the sauce off the heat and blends it until smooth, holding the lid down firmly. Hot sauce can spit, so children stand back for this step."
+      "text": "Blend the sauce, grown-up only. A grown-up takes the sauce off the heat and blends it until smooth, holding the lid down firmly. Hot sauce can spit, so children stand back for this step."
     },
     {
       "@type": "HowToStep",
@@ -107,6 +107,7 @@
     .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
     .points-stepper button:hover { background: var(--bg-alt); }
     .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .serves-stepper output { min-width: 92px; }
     .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
     .quest-photo { margin: 0 0 16px; }
     .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
@@ -116,7 +117,8 @@
     .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
     .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
     @media print {
-      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu { display: none !important; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      .serves-stepper button { display: none !important; }
       body { background: #fff; }
       .chore-header { padding-top: 0; background: none; color: #000; }
       .chore-header p { color: #333; }
@@ -158,32 +160,32 @@
         <a href="/quests/ages-8-10/cooking/">Cooking</a>
       </nav>
       <h1>Hidden-Veg Tomato Pasta Quest, Ages 8–10</h1>
-      <p>Pasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends — and the vegetables disappear.</p>
+      <p>Pasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends, and the vegetables disappear.</p>
     </div>
   </header>
 
   <main class="chore-main">
     <article class="container chore-layout">
 
-      <section class="fact-box" aria-label="Quest summary">
-        <p><strong>What it is:</strong> Pasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends — and the vegetables disappear. <strong>Time:</strong> about 30 minutes. <strong>Serves:</strong> 4. <strong>Needs:</strong> penne, chopped tomatoes, carrot, courgette, onion, a saucepan and a blender</p>
-      </section>
-
       <div class="quest-badges" aria-label="Quest details">
         <span class="quest-badge">Ages 8–10</span>
         <span class="quest-badge">Cooking</span>
-        <span class="quest-badge">about 30 minutes</span>
-        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 coins</span></span>
-        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+        <span class="quest-badge">30 minutes</span>
+        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+          <output id="servesValue" aria-live="polite">Serves: 4</output>
+          <button type="button" id="servesUp" aria-label="More servings">+</button>
+        </span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
         <h2 id="quest-title">The Hidden-Veg Tomato Pasta Quest</h2>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/hidden-veg-tomato-pasta.jpg" alt="A bowl of penne in a smooth orange-red tomato and carrot sauce with grated cheese on top">
-          <figcaption>AI-generated photo for this draft — to be replaced with a real photo when the dish is cooked. Check the photo against the recipe before publishing.</figcaption>
         </figure>
-        <p>The trick is in the blending: carrots and courgette melt into the tomato sauce so you cannot see them, but you can taste how sweet it is. Your child makes the sauce from scratch — no jar needed.</p>
+        <p>The trick is in the blending: carrots and courgette melt into the tomato sauce so you cannot see them, but you can taste how sweet it is. Your child makes the sauce from scratch, no jar needed.</p>
 
         <h3>You will need</h3>
         <ul>
@@ -193,31 +195,31 @@
           <li>A colander</li>
         </ul>
 
-        <h3>Ingredients (serves 4)</h3>
-        <ul>
-          <li>300 g penne</li>
-          <li>400 g tin chopped tomatoes</li>
-          <li>2 carrots, peeled and chopped</li>
-          <li>1 courgette, chopped</li>
-          <li>1 onion, peeled and chopped</li>
-          <li>1 garlic clove, crushed</li>
-          <li>1 tbsp olive oil</li>
-          <li>30 g Parmesan, grated, to serve</li>
+        <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
+        <ul id="ingredientsList">
+          <li data-amount="300" data-unit="g" data-cup="3.0000">300 g penne (about <span class="cup-amount">3 cups</span>)</li>
+          <li data-amount="400" data-unit="g">400 g chopped tomatoes (tinned)</li>
+          <li data-amount="2" data-unit="count">2 carrots, peeled and chopped</li>
+          <li data-amount="1" data-unit="count">1 courgette, chopped</li>
+          <li data-amount="1" data-unit="count">1 onion, peeled and chopped</li>
+          <li data-amount="1" data-unit="count">1 garlic clove, crushed</li>
+          <li data-amount="1" data-unit="tbsp">1 tbsp olive oil</li>
+          <li data-amount="30" data-unit="g" data-cup="0.3333">30 g Parmesan, grated, to serve (about <span class="cup-amount">⅓ cup</span>)</li>
         </ul>
 
         <h3>What to do</h3>
         <ol>
           <li><strong>Soften the vegetables.</strong> A grown-up heats the oil in the saucepan on a medium heat. Add the onion, carrot and courgette and cook for 5 minutes, stirring, until they start to soften. Your child can stir with a long wooden spoon, keeping hands away from the pan edge.</li>
           <li><strong>Add the tomatoes.</strong> Tip in the chopped tomatoes and garlic, stir, and bring the sauce to a gentle bubble. Turn the heat down low, put the lid on and simmer for 15 minutes.</li>
-          <li><strong>Cook the pasta.</strong> While the sauce simmers, a grown-up boils a large pan of water and cooks the penne following the packet time — usually 10–11 minutes — until just soft.</li>
-          <li><strong>Blend the sauce — grown-up only.</strong> A grown-up takes the sauce off the heat and blends it until smooth, holding the lid down firmly. Hot sauce can spit, so children stand back for this step.</li>
+          <li><strong>Cook the pasta.</strong> While the sauce simmers, a grown-up boils a large pan of water and cooks the penne following the packet time, usually 10–11 minutes, until just soft.</li>
+          <li><strong>Blend the sauce, grown-up only.</strong> A grown-up takes the sauce off the heat and blends it until smooth, holding the lid down firmly. Hot sauce can spit, so children stand back for this step.</li>
           <li><strong>Mix and serve.</strong> A grown-up drains the pasta in the colander, tips it back into the pan and stirs in the smooth sauce. Serve in bowls with a sprinkle of Parmesan.</li>
         </ol>
 
         <h3>Allergy note</h3>
         <p>Contains wheat/gluten (penne) and milk (Parmesan). Use gluten-free pasta and leave out the Parmesan if your family needs to.</p>
 
-        <h3>Go further</h3>
+        <h3>Level up</h3>
         <p>Ask a grown-up to look up one more vegetable that disappears into a sauce when it is blended, and try adding it next time.</p>
 
         <h3>Grown-up check-ins</h3>
@@ -231,13 +233,13 @@
         <div class="quest-actions">
           <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
           <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
-          <span class="points-stepper" role="group" aria-label="Suggested reward in coins">
-            <button type="button" id="pointsDown" aria-label="Fewer coins">&minus;</button>
-            <output id="pointsValue" aria-live="polite">10 coins</output>
-            <button type="button" id="pointsUp" aria-label="More coins">+</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -251,14 +253,13 @@
   </a>
 </div>
         </div>
-        <p class="quest-note">Send to DooCoins coming soon — soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
 
-        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Hidden-Veg Tomato Pasta Quest, Ages 8–10 &middot; Reviewed: pending Jake&rsquo;s review &middot; https://doo.co/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html</p>
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; The Hidden-Veg Tomato Pasta Quest, Ages 8–10 &middot; https://doo.co/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html</p>
       </section>
 
       <section class="chore-section" aria-labelledby="more-title">
-        <h2 id="more-title">More Cooking quests</h2>
-        <p>More Cooking quests in this draft batch — all drafts, awaiting Jake&rsquo;s review:</p>
+        <h2 id="more-title">More Cooking Quests</h2>
         <div class="age-grid">
           <a href="../../ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a>
           <a href="../../ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a>
@@ -317,8 +318,8 @@
     var pointsValue = document.getElementById('pointsValue');
     var pointsBadge = document.getElementById('pointsBadge');
     function renderPoints() {
-      pointsValue.textContent = points + (points === 1 ? ' coin' : ' coins');
-      pointsBadge.textContent = points + (points === 1 ? ' coin' : ' coins');
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
     }
     document.getElementById('pointsDown').addEventListener('click', function() {
       if (points > 1) { points -= 1; renderPoints(); }
@@ -326,9 +327,79 @@
     document.getElementById('pointsUp').addEventListener('click', function() {
       if (points < 100) { points += 1; renderPoints(); }
     });
+    var baseServes = 4;
+    var serves = baseServes;
+    var servesValue = document.getElementById('servesValue');
+    var ingredientsHeading = document.getElementById('ingredientsHeading');
+    var ingredientItems = document.querySelectorAll('#ingredientsList li');
+    var originalIngredients = [];
+    ingredientItems.forEach(function(li) { originalIngredients.push(li.innerHTML); });
+    function roundToFractionGrid(value) {
+      var whole = Math.floor(value);
+      var frac = value - whole;
+      var grid = [0, 0.25, 1 / 3, 0.5, 2 / 3, 0.75, 1];
+      var best = grid[0];
+      var bestDiff = Math.abs(frac - grid[0]);
+      for (var i = 1; i < grid.length; i++) {
+        var diff = Math.abs(frac - grid[i]);
+        if (diff < bestDiff - 1e-9) { bestDiff = diff; best = grid[i]; }
+      }
+      if (best === 1) { return whole + 1; }
+      return whole + best;
+    }
+    function formatFraction(value) {
+      var rounded = roundToFractionGrid(value);
+      var whole = Math.floor(rounded);
+      var frac = rounded - whole;
+      var fracText = frac === 0.25 ? '\u00bc' : Math.abs(frac - 1 / 3) < 0.01 ? '\u2153' : frac === 0.5 ? '\u00bd' : Math.abs(frac - 2 / 3) < 0.01 ? '\u2154' : frac === 0.75 ? '\u00be' : '';
+      if (whole === 0) { return fracText; }
+      return String(whole) + fracText;
+    }
+    function formatScaledAmount(value, unit) {
+      var rounded;
+      if (unit === 'g') { rounded = value < 20 ? Math.round(value) : Math.round(value / 5) * 5; }
+      else if (unit === 'ml') { rounded = Math.round(value / 5) * 5; }
+      else { rounded = Math.round(value * 4) / 4; }
+      if (rounded <= 0) { rounded = (unit === 'g' || unit === 'ml') ? 5 : 0.25; }
+      if (unit === 'g' || unit === 'ml') { return String(rounded); }
+      return formatFraction(rounded);
+    }
+    function formatCupAmount(value) {
+      var rounded = roundToFractionGrid(Math.max(value, 0.25));
+      return formatFraction(rounded) + (rounded <= 1 ? ' cup' : ' cups');
+    }
+    function renderServes() {
+      servesValue.textContent = 'Serves: ' + serves;
+      ingredientsHeading.textContent = 'Ingredients (serves ' + serves + ')';
+      var factor = serves / baseServes;
+      ingredientItems.forEach(function(li, i) {
+        if (li.getAttribute('data-scale') === 'no') { return; }
+        var amount = parseFloat(li.getAttribute('data-amount'));
+        var unit = li.getAttribute('data-unit');
+        li.innerHTML = originalIngredients[i].replace(/(\d+\s*\/\s*\d+|\d+(?:\.\d+)?)/, formatScaledAmount(amount * factor, unit));
+        var cupSpan = li.querySelector('.cup-amount');
+        if (cupSpan) {
+          var cupBase = parseFloat(li.getAttribute('data-cup'));
+          cupSpan.textContent = formatCupAmount(cupBase * factor);
+        }
+      });
+    }
+    function scaledIngredientsText() {
+      var parts = [];
+      ingredientItems.forEach(function(li) { parts.push(li.textContent.replace(/\s+/g, ' ').trim()); });
+      return parts.join('; ');
+    }
+    document.getElementById('servesDown').addEventListener('click', function() {
+      if (serves > 1) { serves -= 1; renderServes(); }
+    });
+    document.getElementById('servesUp').addEventListener('click', function() {
+      if (serves < 12) { serves += 1; renderServes(); }
+    });
+    renderServes();
+
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Hidden-Veg Tomato Pasta, Ages 8-10\n\nPasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends - and the vegetables disappear.\n\nIngredients (serves 4): 300 g penne; 400 g chopped tomatoes; 2 carrots; 1 courgette; 1 onion; 1 garlic clove; 1 tbsp olive oil; 30 g Parmesan.\n\n1. Soften onion, carrot and courgette in oil for 5 minutes. 2. Add tomatoes and garlic, simmer 15 minutes. 3. Cook the penne. 4. A grown-up blends the sauce until smooth. 5. Drain the pasta, stir in the sauce, serve with Parmesan.\n\nGo further: ask a grown-up to look up one more vegetable that disappears into a sauce when blended.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the hob, boiling water and blender. Contains wheat and milk.";
+      return "Hidden-Veg Tomato Pasta, Ages 8-10\n\nPasta in a smooth tomato sauce with carrots and courgette hidden inside it. In about 30 minutes your child chops, stirs and blends - and the vegetables disappear.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. Soften onion, carrot and courgette in oil for 5 minutes. 2. Add tomatoes and garlic, simmer 15 minutes. 3. Cook the penne. 4. A grown-up blends the sauce until smooth. 5. Drain the pasta, stir in the sauce, serve with Parmesan.\n\nLevel up: ask a grown-up to look up one more vegetable that disappears into a sauce when blended.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the hob, boiling water and blender. Contains wheat and milk.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();
