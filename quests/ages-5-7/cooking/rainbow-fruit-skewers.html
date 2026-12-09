@@ -125,6 +125,16 @@
       .quest-card, .fact-box { box-shadow: none; border: 1px solid #ccc; }
       .quest-photo img { max-height: 220px; object-fit: cover; }
     }
+    .quest-title-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .quest-title-row h2 { margin: 0; }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown summary { color: inherit; font-weight: inherit; cursor: pointer; list-style: none; text-decoration: none; }
+    .nav-dropdown summary::-webkit-details-marker { display: none; }
+    .nav-dropdown summary::marker { content: ""; }
+    .nav-dropdown summary::after { content: " \25BE"; font-size: 0.8em; }
+    .nav-dropdown ul { position: absolute; top: 100%; left: 0; min-width: 170px; margin: 6px 0 0; padding: 8px 0; list-style: none; background: var(--bg-white); border: 1px solid rgba(11, 52, 78, 0.15); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); z-index: 100; }
+    .nav-dropdown ul li a { display: block; padding: 8px 16px; }
+    .mobile-menu a.mobile-menu__sub { padding-left: 32px; font-size: 0.95rem; }
   </style>
 </head>
 <body>
@@ -138,7 +148,18 @@
         <a href="/#features">Features</a>
         <a href="/#family-plus">Family+</a>
         <a href="/faq.html">FAQ</a>
-        <a href="/quests/">Quests</a>
+        <details class="nav-dropdown">
+          <summary>Quests</summary>
+          <ul>
+            <li><a href="/quests/money/">Money</a></li>
+            <li><a href="/quests/stem/">STEM</a></li>
+            <li><a href="/quests/nature/">Nature</a></li>
+            <li><a href="/quests/creative/">Creative</a></li>
+            <li><a href="/quests/humanities/">Humanities</a></li>
+            <li><a href="/quests/cooking/">Cooking</a></li>
+            <li><a href="/quests/life-skills/">Life Skills</a></li>
+          </ul>
+        </details>
       </div>
       <button class="burger-toggle" id="burgerToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -149,6 +170,13 @@
       <a href="/#family-plus">Family+</a>
       <a href="/faq.html">FAQ</a>
       <a href="/quests/">Quests</a>
+      <a href="/quests/money/" class="mobile-menu__sub">Money</a>
+      <a href="/quests/stem/" class="mobile-menu__sub">STEM</a>
+      <a href="/quests/nature/" class="mobile-menu__sub">Nature</a>
+      <a href="/quests/creative/" class="mobile-menu__sub">Creative</a>
+      <a href="/quests/humanities/" class="mobile-menu__sub">Humanities</a>
+      <a href="/quests/cooking/" class="mobile-menu__sub">Cooking</a>
+      <a href="/quests/life-skills/" class="mobile-menu__sub">Life Skills</a>
     </div>
   </header>
 
@@ -171,17 +199,18 @@
         <span class="quest-badge">Ages 5–7</span>
         <span class="quest-badge">Cooking</span>
         <span class="quest-badge">20 minutes</span>
-        <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
-          <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
-          <output id="servesValue" aria-live="polite">Serves: 4</output>
-          <button type="button" id="servesUp" aria-label="More servings">+</button>
-        </span>
         <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
-        <span class="quest-badge quest-badge--draft">Made with AI</span>
       </div>
 
       <section class="quest-card" id="questCard" aria-labelledby="quest-title">
-        <h2 id="quest-title">The Rainbow Fruit Skewers Quest</h2>
+        <div class="quest-title-row">
+          <h2 id="quest-title">The Rainbow Fruit Skewers Quest</h2>
+          <span class="points-stepper serves-stepper" role="group" aria-label="Serves">
+            <button type="button" id="servesDown" aria-label="Fewer servings">&minus;</button>
+            <output id="servesValue" aria-live="polite">Serves: 4</output>
+            <button type="button" id="servesUp" aria-label="More servings">+</button>
+          </span>
+        </div>
         <figure class="quest-photo">
           <img src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate: strawberries, orange segments, pineapple, kiwi, blueberries and grapes threaded in rainbow order">
         </figure>
