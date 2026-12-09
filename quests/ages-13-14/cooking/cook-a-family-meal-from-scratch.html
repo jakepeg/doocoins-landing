@@ -241,7 +241,7 @@
             <button type="button" id="pointsUp" aria-label="More coins">+</button>
           </span>
         </div>
-        <p class="quest-note">Suggested reward only — your family sets the coins. There is no fixed exchange rate between coins and real money. 10 coins is a placeholder until the DooCoins reward range is confirmed.</p>
+        <p class="quest-note">Suggested reward only — your family sets the DooCoins value, 10 is a placeholder.</p>
 
         <div class="quest-actions" id="getDooCoins">
 <div class="store-badges">
@@ -332,7 +332,7 @@
     });
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Cook a Family Meal from Scratch, Ages 13-14\n\nPlan it, cook it, serve it - a whole roast dinner, from scratch. In about 1 hour 30 minutes your child runs the kitchen like a head chef, with a grown-up on hand.\n\nIngredients (serves 4): 1 whole chicken about 1.5 kg; 800 g potatoes; 4 carrots; 200 g green beans; 2 tbsp vegetable oil; salt and pepper; gravy if used.\n\n1. Write the plan, working backwards from serving time. 2. A grown-up heats the oven to 190C (Gas Mark 5); prepare the chicken. 3. Roast about 1 hour 20 minutes, basting halfway. 4. Add oiled potatoes after 30 minutes. 5. Boil beans and carrots near the end; rest the chicken 15 minutes, check juices run clear, carve and serve.\n\nGo further: ask a grown-up to look up how to use leftover chicken the next day.\n\nSuggested reward: 10 coins (placeholder; your family sets the coins).\nAdult supervision: a grown-up handles the oven and carving. Chicken must be cooked through, juices run clear. Wash hands after raw chicken.";
+      return "Cook a Family Meal from Scratch, Ages 13-14\n\nPlan it, cook it, serve it - a whole roast dinner, from scratch. In about 1 hour 30 minutes your child runs the kitchen like a head chef, with a grown-up on hand.\n\nIngredients (serves 4): 1 whole chicken about 1.5 kg; 800 g potatoes; 4 carrots; 200 g green beans; 2 tbsp vegetable oil; salt and pepper; gravy if used.\n\n1. Write the plan, working backwards from serving time. 2. A grown-up heats the oven to 190C (Gas Mark 5); prepare the chicken. 3. Roast about 1 hour 20 minutes, basting halfway. 4. Add oiled potatoes after 30 minutes. 5. Boil beans and carrots near the end; rest the chicken 15 minutes, check juices run clear, carve and serve.\n\nGo further: ask a grown-up to look up how to use leftover chicken the next day.\n\nSuggested reward only — your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the oven and carving. Chicken must be cooked through, juices run clear. Wash hands after raw chicken.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();
