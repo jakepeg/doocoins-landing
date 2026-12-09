@@ -1,0 +1,45 @@
+# Canonical-URL redirects (301): clean/duplicate URLs -> canonical form.
+# .html is canonical for the old site pages; the clean form is canonical for quests.
+# Quest-page clean URLs serve the page (verified 200), so they redirect to .html.
+
+# Old site pages: clean URL -> .html
+/faq /faq.html 301!
+/faq-parents /faq-parents.html 301!
+/faq-kids /faq-kids.html 301!
+/chores-by-age /chores-by-age.html 301!
+/chores-for-5-year-olds /chores-for-5-year-olds.html 301!
+/chores-for-6-year-olds /chores-for-6-year-olds.html 301!
+/chores-for-7-year-olds /chores-for-7-year-olds.html 301!
+/chores-for-8-year-olds /chores-for-8-year-olds.html 301!
+/chores-for-9-year-olds /chores-for-9-year-olds.html 301!
+/chores-for-10-year-olds /chores-for-10-year-olds.html 301!
+/chores-for-11-year-olds /chores-for-11-year-olds.html 301!
+/chores-for-12-year-olds /chores-for-12-year-olds.html 301!
+/chores-for-13-year-olds /chores-for-13-year-olds.html 301!
+/chores-for-14-year-olds /chores-for-14-year-olds.html 301!
+/privacy /privacy.html 301!
+/index.html / 301!
+
+# Quest section: index.html -> clean directory URL
+/quests/index.html /quests/ 301!
+/quests/money/index.html /quests/money/ 301!
+/quests/stem/index.html /quests/stem/ 301!
+/quests/nature/index.html /quests/nature/ 301!
+/quests/creative/index.html /quests/creative/ 301!
+/quests/humanities/index.html /quests/humanities/ 301!
+/quests/cooking/index.html /quests/cooking/ 301!
+/quests/life-skills/index.html /quests/life-skills/ 301!
+
+# Quest pages: clean URL -> .html (canonical)
+/quests/ages-8-10/money/saving-vs-spending-jars /quests/ages-8-10/money/saving-vs-spending-jars.html 301!
+/quests/ages-5-7/cooking/rainbow-fruit-skewers /quests/ages-5-7/cooking/rainbow-fruit-skewers.html 301!
+/quests/ages-5-7/cooking/pitta-pizzas /quests/ages-5-7/cooking/pitta-pizzas.html 301!
+/quests/ages-5-7/cooking/rice-paper-rolls /quests/ages-5-7/cooking/rice-paper-rolls.html 301!
+/quests/ages-8-10/cooking/banana-pancakes /quests/ages-8-10/cooking/banana-pancakes.html 301!
+/quests/ages-8-10/cooking/hidden-veg-tomato-pasta /quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html 301!
+/quests/ages-8-10/cooking/simple-sushi /quests/ages-8-10/cooking/simple-sushi.html 301!
+/quests/ages-11-12/cooking/cheesy-veg-muffins /quests/ages-11-12/cooking/cheesy-veg-muffins.html 301!
+/quests/ages-11-12/cooking/homemade-fish-fingers /quests/ages-11-12/cooking/homemade-fish-fingers.html 301!
+/quests/ages-11-12/cooking/spaghetti-bolognese /quests/ages-11-12/cooking/spaghetti-bolognese.html 301!
+/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch /quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html 301!
+/quests/ages-13-14/cooking/soda-bread-from-start-to-finish /quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html 301!

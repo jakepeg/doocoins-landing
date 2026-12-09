@@ -9,7 +9,18 @@
   <meta property="og:description" content="Turn everyday tasks into motivation, routines, and rewards. Download free.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://doo.co">
+  <link rel="canonical" href="https://doo.co/">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .nav-dropdown { position: relative; }
+    .nav-dropdown summary { cursor: pointer; list-style: none; color: inherit; font-weight: inherit; }
+    .nav-dropdown summary::-webkit-details-marker { display: none; }
+    .nav-dropdown summary::after { content: " \25BE"; font-size: 0.8em; }
+    .nav-dropdown ul { position: absolute; top: 100%; left: 0; min-width: 180px; margin: 8px 0 0; padding: 8px 0; list-style: none; background: var(--bg-white, #fff); border: 1px solid rgba(11, 52, 78, 0.15); border-radius: var(--radius-md, 8px); box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.15)); z-index: 100; }
+    .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
+    .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
+    .mobile-menu__sub { padding-left: 32px !important; font-size: 0.9rem; }
+  </style>
   <link rel="icon" href="logo.svg" type="image/svg+xml">
   <title>DooCoins – Kids Chore &amp; Rewards App for Families</title>
   <script type="application/ld+json">
@@ -48,6 +59,17 @@
         <a href="#features">Features</a>
         <a href="#family-plus">Family+</a>
         <a href="faq.html">FAQ</a>
+        <details class="nav-dropdown"><summary>Quests</summary>
+          <ul>
+            <li><a href="/quests/money/">Money</a></li>
+            <li><a href="/quests/stem/">STEM</a></li>
+            <li><a href="/quests/nature/">Nature</a></li>
+            <li><a href="/quests/creative/">Creative</a></li>
+            <li><a href="/quests/humanities/">Humanities</a></li>
+            <li><a href="/quests/cooking/">Cooking</a></li>
+            <li><a href="/quests/life-skills/">Life Skills</a></li>
+          </ul>
+        </details>
       </div>
       <button class="burger-toggle" id="burgerToggle" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -57,6 +79,14 @@
       <a href="#features">Features</a>
       <a href="#family-plus">Family+</a>
       <a href="faq.html">FAQ</a>
+      <a href="/quests/">Quests</a>
+      <a href="/quests/money/" class="mobile-menu__sub">Money</a>
+      <a href="/quests/stem/" class="mobile-menu__sub">STEM</a>
+      <a href="/quests/nature/" class="mobile-menu__sub">Nature</a>
+      <a href="/quests/creative/" class="mobile-menu__sub">Creative</a>
+      <a href="/quests/humanities/" class="mobile-menu__sub">Humanities</a>
+      <a href="/quests/cooking/" class="mobile-menu__sub">Cooking</a>
+      <a href="/quests/life-skills/" class="mobile-menu__sub">Life Skills</a>
     </div>
   </header>
 
@@ -276,6 +306,7 @@
       </div>
       <div class="footer-links">
         <a href="chores-by-age.html">Chores by Age</a>
+        <a href="/quests/">Quests</a>
         <a href="faq.html">FAQ</a>
         <a href="privacy.html">Privacy Policy</a>
         <a href="mailto:hello@doo.co">hello@doo.co</a>
