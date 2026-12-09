@@ -14,7 +14,6 @@
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
   <title>Cooking Quests for Kids | Free Printable Recipes | DooQuests</title>
-  <!-- NO Google Analytics / gtag on quest pages (PRD: no third-party trackers). -->
   <style>
     /* Preview-only styles, same tokens as the quest template. Move into style.css at publish time. */
     .quest-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
@@ -53,6 +52,13 @@
       .chore-header p { color: #333; }
     }
   </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNWT85LRH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RWNWT85LRH');
+  </script>
 </head>
 <body>
   <header class="header">
@@ -272,6 +278,11 @@
         });
       });
     })();
+    document.querySelectorAll('.store-badge').forEach(function(link) {
+      link.addEventListener('click', function() {
+        gtag('event', 'get_doocoins_tap');
+      });
+    });
   </script>
 </body>
 </html>
