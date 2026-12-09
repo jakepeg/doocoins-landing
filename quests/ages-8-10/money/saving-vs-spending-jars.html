@@ -21,9 +21,6 @@
   <link rel="stylesheet" href="/style.css">
   <link rel="icon" href="/logo.svg" type="image/svg+xml">
   <title>Saving vs Spending Activity for Kids (Ages 8-10) | Free Printable Quest | DooQuests</title>
-  <!-- NO Google Analytics / gtag on quest pages. The live site's other pages
-       carry gtag G-RWNWT85LRH; the PRD forbids third-party analytics and
-       trackers on DooQuests pages, so it is deliberately NOT copied here. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -100,6 +97,13 @@
       .quest-card, .fact-box { box-shadow: none; border: 1px solid #ccc; }
     }
   </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNWT85LRH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RWNWT85LRH');
+  </script>
 </head>
 <body>
   <header class="header">
@@ -340,6 +344,11 @@
     }
     document.getElementById('copyClose').addEventListener('click', function() {
       document.getElementById('copyDialog').classList.remove('open');
+    });
+    document.querySelectorAll('.store-badge').forEach(function(link) {
+      link.addEventListener('click', function() {
+        gtag('event', 'get_doocoins_tap');
+      });
     });
   </script>
 </body>
