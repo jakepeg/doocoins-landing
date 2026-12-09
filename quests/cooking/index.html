@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cooking quests for kids ages 5-14: fruit skewers, pitta pizzas, sushi, pasta, fish fingers and more. Print it, copy it, and get DooCoins to turn it into a rewarded task.">
+  <!-- DRAFT ONLY: noindex until Jake reviews and approves these pages. Not in sitemap.xml. Do not publish. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Cooking Quests for Kids | DooQuests">
+  <meta property="og:description" content="Cooking quests for kids ages 5-14, with a new Dish of the Day. Print it, copy it, no sign-up.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://doo.co/quests/cooking/">
+  <link rel="canonical" href="https://doo.co/quests/cooking/">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <title>Cooking Quests for Kids | Free Printable Recipes | DooQuests</title>
+  <!-- NO Google Analytics / gtag on quest pages (PRD: no third-party trackers). -->
+  <style>
+    /* Draft-only styles, same tokens as the quest template. Move into style.css at publish time. */
+    .quest-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .quest-badge { display: inline-block; padding: 5px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 600; background: var(--bg-white); color: var(--text-primary); border: 1px solid rgba(11, 52, 78, 0.15); }
+    .quest-badge--draft { background: #fff3cd; color: #664d03; border-color: #ffda6a; }
+    .dish-of-day { background: var(--bg-white); border: 2px solid var(--teal); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); padding: 24px 28px; margin-bottom: 24px; }
+    .dish-of-day h2 { font-size: 1.4rem; margin-bottom: 8px; }
+    .dish-of-day p { color: var(--text-secondary); margin-bottom: 12px; }
+    .dish-of-day img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; margin-bottom: 12px; }
+    .dish-of-day .quest-note { font-size: 0.9rem; color: var(--text-muted); }
+    .quest-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 24px; }
+    .quest-list-item { background: var(--bg-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border: 1px solid rgba(11, 52, 78, 0.08); overflow: hidden; }
+    .quest-list-item img { width: 100%; height: 160px; object-fit: cover; display: block; }
+    .quest-list-item .quest-list-body { padding: 16px; }
+    .quest-list-item h3 { font-size: 1.05rem; margin-bottom: 6px; }
+    .quest-list-item h3 a { color: var(--text-primary); text-decoration: none; }
+    .quest-list-item p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 8px; }
+    .quest-list-item .quest-badge { font-size: 0.8rem; }
+    @media print {
+      .header, .footer, .mobile-menu { display: none !important; }
+      body { background: #fff; }
+      .chore-header { padding-top: 0; background: none; color: #000; }
+      .chore-header p { color: #333; }
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="/">
+        <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+        <span class="logo-text">DooCoins</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#features">Features</a>
+        <a href="/#family-plus">Family+</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/quests/">Quests</a>
+      </div>
+      <button class="burger-toggle" id="burgerToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/#features">Features</a>
+      <a href="/#family-plus">Family+</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/quests/">Quests</a>
+    </div>
+  </header>
+
+  <header class="chore-header">
+    <div class="container chore-layout">
+      <nav class="bread-links" aria-label="Breadcrumb">
+        <a href="/quests/">Quests</a> &rsaquo; Cooking
+      </nav>
+      <h1>Cooking Quests, Ages 5&ndash;14</h1>
+      <p>Eleven recipes children can really cook — no heat, hob, oven and a full family meal. Every quest is written for a parent and child to cook together, with UK measures, an allergy note and a grown-up on hand.</p>
+    </div>
+  </header>
+
+  <main class="chore-main">
+    <article class="container chore-layout">
+
+      <div class="quest-badges" aria-label="Draft status">
+        <span class="quest-badge">Cooking</span>
+        <span class="quest-badge">11 quests</span>
+        <span class="quest-badge quest-badge--draft">Draft — made with AI, awaiting human review</span>
+      </div>
+
+      <!-- Dish of the Day. No-JS fallback shows Rainbow Fruit Skewers (dish 1) with a link to the full list below. With JS, the banner is filled in from the list by day-of-year, so a new quest becomes Dish of the Day on its publish day and then joins the rotation. No external call, no tracking. -->
+      <section class="dish-of-day" id="dishOfDay" aria-labelledby="dishTitle">
+        <h2 id="dishTitle">Dish of the Day — Rainbow Fruit Skewers</h2>
+        <a id="dishLink" href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">
+          <img id="dishPhoto" src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate">
+        </a>
+        <p id="dishSummary">Ages 5–7 · about 20 minutes · No heat. Rainbow fruit on sticks — wash, sort and thread fruit in rainbow order, then eat a rainbow.</p>
+        <p><a class="btn btn-primary" id="dishButton" href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">Cook it today</a></p>
+        <p class="quest-note">A new Cooking quest joins the list most days — come back tomorrow for a different Dish of the Day. Photo: AI-generated for this draft.</p>
+      </section>
+
+      <section aria-labelledby="all-cooking-title">
+        <h2 id="all-cooking-title">All Cooking quests</h2>
+        <div class="quest-list">
+          <article class="quest-list-item">
+            <a href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html"><img src="/quests/cooking/images/rainbow-fruit-skewers.jpg" alt="Rainbow fruit skewers on a white plate"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rainbow-fruit-skewers.html">Rainbow Fruit Skewers</a></h3><p>No heat. Thread fruit in rainbow order and eat it.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 20 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-5-7/cooking/pitta-pizzas.html"><img src="/quests/cooking/images/pitta-pizzas.jpg" alt="Four small pitta pizzas with cheese, sweetcorn and red pepper"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/pitta-pizzas.html">Pitta Pizzas</a></h3><p>Mini pizzas on pitta breads, toppings your way.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 20 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-5-7/cooking/rice-paper-rolls.html"><img src="/quests/cooking/images/rice-paper-rolls.jpg" alt="Fresh rice paper rolls with vegetables and tofu and peanut dipping sauce"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-5-7/cooking/rice-paper-rolls.html">Rice Paper Rolls</a></h3><p>See-through rolls: dip, fill and roll. No heat.</p><span class="quest-badge">Ages 5–7</span> <span class="quest-badge">about 25 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-8-10/cooking/banana-pancakes.html"><img src="/quests/cooking/images/banana-pancakes.jpg" alt="A stack of banana pancakes with sliced banana and honey"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/banana-pancakes.html">Banana Pancakes</a></h3><p>Soft, sweet pancakes from spotty bananas.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 20 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html"><img src="/quests/cooking/images/hidden-veg-tomato-pasta.jpg" alt="A bowl of penne in smooth tomato and carrot sauce with grated cheese"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html">Hidden-Veg Tomato Pasta</a></h3><p>Carrots and courgette disappear into the sauce.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 30 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-8-10/cooking/simple-sushi.html"><img src="/quests/cooking/images/simple-sushi.jpg" alt="Sushi rolls filled with cooked chicken, cucumber and avocado with soy sauce"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-8-10/cooking/simple-sushi.html">Simple Sushi</a></h3><p>Cooked chicken, cucumber and avocado rolls. No raw fish.</p><span class="quest-badge">Ages 8–10</span> <span class="quest-badge">about 30 minutes + cooling</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-11-12/cooking/homemade-fish-fingers.html"><img src="/quests/cooking/images/homemade-fish-fingers.jpg" alt="Golden fish fingers with ketchup and a lemon wedge"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/homemade-fish-fingers.html">Homemade Fish Fingers</a></h3><p>Flour, egg, breadcrumbs — three bowls, one golden coating.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 30 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-11-12/cooking/cheesy-veg-muffins.html"><img src="/quests/cooking/images/cheesy-veg-muffins.jpg" alt="Cheesy vegetable muffins with sweetcorn and carrot, one cut open"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/cheesy-veg-muffins.html">Cheesy Veg Muffins</a></h3><p>Savoury muffins with sweetcorn, carrot and cheese.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 35 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-11-12/cooking/spaghetti-bolognese.html"><img src="/quests/cooking/images/spaghetti-bolognese.jpg" alt="A bowl of spaghetti Bolognese with beef mince sauce and Parmesan"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-11-12/cooking/spaghetti-bolognese.html">Spaghetti Bolognese</a></h3><p>The family classic: brown, stir and simmer. No rushing.</p><span class="quest-badge">Ages 11–12</span> <span class="quest-badge">about 45 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html"><img src="/quests/cooking/images/cook-a-family-meal-from-scratch.jpg" alt="A roast chicken dinner with potatoes, carrots and green beans"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html">Cook a Family Meal from Scratch</a></h3><p>Plan it, cook it, serve it — a whole roast dinner.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">about 1 hour 30 minutes</span></div>
+          </article>
+          <article class="quest-list-item">
+            <a href="/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html"><img src="/quests/cooking/images/soda-bread-from-start-to-finish.jpg" alt="A round loaf of soda bread with a cross on top, with butter"></a>
+            <div class="quest-list-body"><h3><a href="/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html">Soda Bread from Start to Finish</a></h3><p>A proper loaf with no yeast and no waiting.</p><span class="quest-badge">Ages 13–14</span> <span class="quest-badge">about 45 minutes</span></div>
+          </article>
+        </div>
+        <p class="quest-note">All 11 pages are drafts — made with AI, awaiting Jake&rsquo;s review. Nothing here is published or in the sitemap.</p>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="logo" href="/">
+          <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+          <span class="logo-text">DooCoins</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="/quests/">Quests</a>
+        <a href="/chores-by-age.html">Chores by Age</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="mailto:hello@doo.co">hello@doo.co</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 DooCoins. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    var burgerToggle = document.getElementById('burgerToggle');
+    var mobileMenu = document.getElementById('mobileMenu');
+    burgerToggle.addEventListener('click', function() {
+      burgerToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        burgerToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // Dish of the Day: picks one dish from the list below by day-of-year.
+    // No external call, no tracking, no storage. A newly published dish is
+    // added to this list and becomes Dish of the Day on its publish day by
+    // putting it first that day; after that it joins the normal rotation.
+    // If JS is off, the page keeps its hard-coded fallback (Rainbow Fruit
+    // Skewers, dish 1) and the full list below still works.
+    var dishes = [
+      { title: "Rainbow Fruit Skewers", band: "Ages 5–7", time: "about 20 minutes", tag: "No heat. Rainbow fruit on sticks — wash, sort and thread fruit in rainbow order, then eat a rainbow.", href: "/quests/ages-5-7/cooking/rainbow-fruit-skewers.html", img: "/quests/cooking/images/rainbow-fruit-skewers.jpg", alt: "Rainbow fruit skewers on a white plate" },
+      { title: "Pitta Pizzas", band: "Ages 5–7", time: "about 20 minutes", tag: "Oven with adult. Mini pizzas on pitta breads, toppings your way.", href: "/quests/ages-5-7/cooking/pitta-pizzas.html", img: "/quests/cooking/images/pitta-pizzas.jpg", alt: "Four small pitta pizzas with cheese, sweetcorn and red pepper" },
+      { title: "Rice Paper Rolls", band: "Ages 5–7", time: "about 25 minutes", tag: "No heat. See-through rolls: dip, fill and roll.", href: "/quests/ages-5-7/cooking/rice-paper-rolls.html", img: "/quests/cooking/images/rice-paper-rolls.jpg", alt: "Fresh rice paper rolls with vegetables and tofu and peanut dipping sauce" },
+      { title: "Banana Pancakes", band: "Ages 8–10", time: "about 20 minutes", tag: "Hob with adult. Soft, sweet pancakes from spotty bananas.", href: "/quests/ages-8-10/cooking/banana-pancakes.html", img: "/quests/cooking/images/banana-pancakes.jpg", alt: "A stack of banana pancakes with sliced banana and honey" },
+      { title: "Hidden-Veg Tomato Pasta", band: "Ages 8–10", time: "about 30 minutes", tag: "Hob with adult. Carrots and courgette disappear into the sauce.", href: "/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html", img: "/quests/cooking/images/hidden-veg-tomato-pasta.jpg", alt: "A bowl of penne in smooth tomato and carrot sauce with grated cheese" },
+      { title: "Simple Sushi", band: "Ages 8–10", time: "about 30 minutes + cooling", tag: "No heat. Cooked chicken, cucumber and avocado rolls. No raw fish.", href: "/quests/ages-8-10/cooking/simple-sushi.html", img: "/quests/cooking/images/simple-sushi.jpg", alt: "Sushi rolls filled with cooked chicken, cucumber and avocado with soy sauce" },
+      { title: "Homemade Fish Fingers", band: "Ages 11–12", time: "about 30 minutes", tag: "Oven with adult. Flour, egg, breadcrumbs — three bowls, one golden coating.", href: "/quests/ages-11-12/cooking/homemade-fish-fingers.html", img: "/quests/cooking/images/homemade-fish-fingers.jpg", alt: "Golden fish fingers with ketchup and a lemon wedge" },
+      { title: "Cheesy Veg Muffins", band: "Ages 11–12", time: "about 35 minutes", tag: "Oven with adult. Savoury muffins with sweetcorn, carrot and cheese.", href: "/quests/ages-11-12/cooking/cheesy-veg-muffins.html", img: "/quests/cooking/images/cheesy-veg-muffins.jpg", alt: "Cheesy vegetable muffins with sweetcorn and carrot, one cut open" },
+      { title: "Spaghetti Bolognese", band: "Ages 11–12", time: "about 45 minutes", tag: "Hob with adult. The family classic: brown, stir and simmer. No rushing.", href: "/quests/ages-11-12/cooking/spaghetti-bolognese.html", img: "/quests/cooking/images/spaghetti-bolognese.jpg", alt: "A bowl of spaghetti Bolognese with beef mince sauce and Parmesan" },
+      { title: "Cook a Family Meal from Scratch", band: "Ages 13–14", time: "about 1 hour 30 minutes", tag: "Oven with adult. Plan it, cook it, serve it — a whole roast dinner.", href: "/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html", img: "/quests/cooking/images/cook-a-family-meal-from-scratch.jpg", alt: "A roast chicken dinner with potatoes, carrots and green beans" },
+      { title: "Soda Bread from Start to Finish", band: "Ages 13–14", time: "about 45 minutes", tag: "Oven with adult. A proper loaf with no yeast and no waiting.", href: "/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html", img: "/quests/cooking/images/soda-bread-from-start-to-finish.jpg", alt: "A round loaf of soda bread with a cross on top, with butter" }
+    ];
+    (function() {
+      var now = new Date();
+      var start = new Date(now.getFullYear(), 0, 0);
+      var dayOfYear = Math.floor((now - start) / 86400000);
+      var dish = dishes[dayOfYear % dishes.length];
+      document.getElementById('dishTitle').textContent = "Dish of the Day — " + dish.title;
+      document.getElementById('dishLink').href = dish.href;
+      var photo = document.getElementById('dishPhoto');
+      photo.src = dish.img; photo.alt = dish.alt;
+      document.getElementById('dishSummary').textContent = dish.band + " · " + dish.time + " · " + dish.tag;
+      document.getElementById('dishButton').href = dish.href;
+    })();
+  </script>
+</body>
+</html>
