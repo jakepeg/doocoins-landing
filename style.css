@@ -1384,7 +1384,7 @@ ul {
   flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 20px;
-  color: var(--text-secondary);
+  color: var(--teal-light);
   font-size: 0.94rem;
 }
 
@@ -1393,7 +1393,7 @@ ul {
 .bread-links a:visited,
 .bread-links a:hover,
 .bread-links a:active {
-  color: var(--text-secondary);
+  color: var(--teal-light);
 }
 
 .age-nav {
