@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Step into castle life and act out a day as a cook, a guard and a messenger in this 60-minute quest for ages 8-10. Jobs, timetables and role play.">
+  <!-- PREVIEW ONLY: noindex until Jake reviews and approves this page for the Batch 1 publish. Not in sitemap.xml. -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="A Day in a Castle for Kids (Ages 8–10) | DooQuests">
+  <meta property="og:description" content="A 60-minute castle life quest for ages 8-10. Act out a day as a cook, a guard and a messenger.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://doo.co/quests/ages-8-10/humanities/a-day-in-a-castle.html">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="A Day in a Castle for Kids (Ages 8–10) | DooQuests">
+  <meta name="twitter:description" content="A 60-minute castle life quest for ages 8-10. Act out a day as a cook, a guard and a messenger.">
+  <link rel="canonical" href="https://doo.co/quests/ages-8-10/humanities/a-day-in-a-castle.html">
+  <!-- NOTE: root-relative paths. Quest pages live 3 levels deep
+       (/quests/ages-8-10/money/...), so relative links like "style.css"
+       would break. Existing root pages use relative paths; quest pages
+       must use the leading slash. -->
+  <link rel="stylesheet" href="/style.css">
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <title>A Day in a Castle for Kids (Ages 8–10) | DooQuests</title>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "A Day in a Castle for Kids (Ages 8–10)",
+    "description": "Step into castle life and act out a day as a cook, a guard and a messenger in this 60-minute quest for ages 8-10. Jobs, timetables and role play.",
+    "totalTime": "PT60M",
+    "supply": [
+      {
+        "@type": "HowToSupply",
+        "name": "Paper and a pencil"
+      },
+      {
+        "@type": "HowToSupply",
+        "name": "A ruler"
+      },
+      {
+        "@type": "HowToSupply",
+        "name": "Three pieces of card, for job cards"
+      },
+      {
+        "@type": "HowToSupply",
+        "name": "Coloured pens"
+      },
+      {
+        "@type": "HowToSupply",
+        "name": "A timer or a clock"
+      },
+      {
+        "@type": "HowToSupply",
+        "name": "Dressing-up bits from home if you like, like an apron or a hat"
+      }
+    ],
+    "step": [
+      {
+        "@type": "HowToStep",
+        "name": "Meet the castle",
+        "text": "Meet the castle. Draw a simple map of a castle: the great hall, the kitchen, the stables, the walls and the gate. Mark where each worker spends the day."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Pick three jobs",
+        "text": "Pick three jobs. Choose three from this list: cook, guard, messenger, blacksmith, stable hand, baker. Write each one on a card, with its main task underneath."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Plan the day",
+        "text": "Plan the day. Make a timetable from morning to night. The cook starts before sunrise to light the kitchen fire, the guard walks the walls, the messenger rides out with news, and the baker kneads dough for the evening meal."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Act out the morning",
+        "text": "Act out the morning. Play the first job for 10 minutes. The cook plans a meal from bread, vegetables and stew. The guard checks the gate and calls out who may enter. The messenger practises a message to deliver word for word."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Act out the afternoon",
+        "text": "Act out the afternoon. Play the second job for 10 minutes. The blacksmith mends a horseshoe, the stable hand feeds the horses and clears out the stalls, the baker kneads dough and shapes loaves."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Act out the evening",
+        "text": "Act out the evening. Play the third job for 10 minutes. The cook serves the meal in the great hall, the guard locks the gate at sunset, the messenger reports back to the lord."
+      },
+      {
+        "@type": "HowToStep",
+        "name": "Tell the day",
+        "text": "Tell the day. Read your timetable to a grown-up and say which job was hardest, which job you liked best, and which you would choose for real."
+      }
+    ]
+  }
+  </script>
+  <style>
+    /* ============================================================
+       PROPOSED addition to style.css at publish time.
+       These quest-card styles do not exist in style.css yet.
+       They are kept in this <style> block in the DRAFT template only
+       so the template renders standalone for review. At publish,
+       move them into style.css and delete this block.
+       ============================================================ */
+    .quest-badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
+    .quest-badge {
+      display: inline-block; padding: 5px 14px; border-radius: 20px;
+      font-size: 0.85rem; font-weight: 600;
+      background: var(--bg-white); color: var(--text-primary);
+      border: 1px solid rgba(11, 52, 78, 0.15);
+    }
+    .quest-badge--points { background: var(--teal); color: var(--white); border-color: var(--teal); }
+    .quest-badge--draft { background: #fff3cd; color: #664d03; border-color: #ffda6a; }
+    .quest-photo { margin: 0 0 16px; }
+    .quest-photo img { width: 100%; height: auto; border-radius: var(--radius-md); display: block; }
+    .quest-card { background: var(--bg-white); border-radius: var(--radius-md); box-shadow: var(--shadow-sm); border: 1px solid rgba(11, 52, 78, 0.08); padding: 24px 28px; margin-bottom: 24px; }
+    .quest-card h2 { font-size: 1.4rem; margin-bottom: 10px; }
+    .quest-card h3 { font-size: 1.1rem; margin: 20px 0 8px; }
+    .quest-card p { color: var(--text-secondary); margin-bottom: 12px; }
+    .quest-card ol { list-style: decimal; padding-left: 24px; color: var(--text-secondary); }
+    .quest-card ol li { margin-bottom: 10px; line-height: 1.6; }
+    .quest-card ul { list-style: disc; padding-left: 24px; color: var(--text-secondary); }
+    .quest-card ul li { margin-bottom: 6px; line-height: 1.6; }
+    .quest-actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin: 20px 0 8px; }
+    .quest-note { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 4px; }
+    .points-stepper { display: inline-flex; align-items: center; gap: 0; border: 2px solid var(--navy); border-radius: var(--radius-sm); overflow: hidden; }
+    .points-stepper button { background: var(--bg-white); border: none; width: 44px; height: 44px; font-size: 1.25rem; font-weight: 700; color: var(--navy); cursor: pointer; }
+    .points-stepper button:hover { background: var(--bg-alt); }
+    .points-stepper output { min-width: 88px; text-align: center; font-weight: 700; color: var(--text-primary); }
+    .quest-footer { font-size: 0.85rem; color: var(--text-muted); border-top: 1px solid var(--bg-alt); padding-top: 16px; margin-top: 20px; }
+    .copy-dialog { display: none; position: fixed; inset: 0; background: rgba(7, 38, 56, 0.6); z-index: 2000; align-items: center; justify-content: center; padding: 24px; }
+    .copy-dialog.open { display: flex; }
+    .copy-dialog-box { background: var(--bg-white); border-radius: var(--radius-md); padding: 24px; max-width: 560px; width: 100%; }
+    .copy-dialog-box textarea { width: 100%; height: 220px; margin: 12px 0; font: inherit; padding: 10px; }
+    .nav-dropdown { position: relative; }
+    .nav-dropdown summary { cursor: pointer; list-style: none; color: rgba(255, 255, 255, 0.7); font-weight: inherit; }
+    .nav-dropdown summary:hover { color: var(--white); }
+    .nav-dropdown summary::-webkit-details-marker { display: none; }
+    .nav-dropdown summary::after { content: " \25BE"; font-size: 0.8em; }
+    .nav-dropdown ul { position: absolute; top: 100%; left: 0; min-width: 180px; margin: 8px 0 0; padding: 8px 0; list-style: none; background: var(--bg-white, #fff); border: 1px solid rgba(11, 52, 78, 0.15); border-radius: var(--radius-md, 8px); box-shadow: var(--shadow-sm, 0 2px 8px rgba(0, 0, 0, 0.15)); z-index: 100; }
+    .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
+    .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
+    .mobile-menu__sub { padding-left: 32px !important; font-size: 0.9rem; }
+    @media print {
+      .quest-photo img { max-height: 220px; object-fit: cover; }
+      .header, .footer, .quest-actions, .copy-dialog, .mobile-menu, section[aria-labelledby="more-title"], .quest-note--send { display: none !important; }
+      body { background: #fff; }
+      .chore-header { padding-top: 0; background: none; color: #000; }
+      .chore-header p { color: #333; }
+      .quest-card, .fact-box { box-shadow: none; border: 1px solid #ccc; }
+    }
+  </style>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNWT85LRH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-RWNWT85LRH');
+  </script>
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="/">
+        <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+        <span class="logo-text">DooCoins</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#features">Features</a>
+        <a href="/#family-plus">Family+</a>
+        <a href="/faq.html">FAQ</a>
+        <details class="nav-dropdown"><summary>Quests</summary>
+          <ul>
+            <li><a href="/quests/money/">Money</a></li>
+            <li><a href="/quests/stem/">STEM</a></li>
+            <li><a href="/quests/nature/">Nature</a></li>
+            <li><a href="/quests/creative/">Creative</a></li>
+            <li><a href="/quests/humanities/">Humanities</a></li>
+            <li><a href="/quests/cooking/">Cooking</a></li>
+            <li><a href="/quests/life-skills/">Life Skills</a></li>
+          </ul>
+        </details>
+      </div>
+      <button class="burger-toggle" id="burgerToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="/#features">Features</a>
+      <a href="/#family-plus">Family+</a>
+      <a href="/faq.html">FAQ</a>
+      <a href="/quests/">Quests</a>
+      <a href="/quests/money/" class="mobile-menu__sub">Money</a>
+      <a href="/quests/stem/" class="mobile-menu__sub">STEM</a>
+      <a href="/quests/nature/" class="mobile-menu__sub">Nature</a>
+      <a href="/quests/creative/" class="mobile-menu__sub">Creative</a>
+      <a href="/quests/humanities/" class="mobile-menu__sub">Humanities</a>
+      <a href="/quests/cooking/" class="mobile-menu__sub">Cooking</a>
+      <a href="/quests/life-skills/" class="mobile-menu__sub">Life Skills</a>
+    </div>
+  </header>
+
+  <header class="chore-header">
+    <div class="container chore-layout">
+      <nav class="bread-links" aria-label="Breadcrumb">
+        <a href="/quests/">Quests</a> &rsaquo;
+        Ages 8&ndash;10 &rsaquo;
+        <a href="/quests/humanities/">Humanities</a>
+      </nav>
+      <h1>A Day in a Castle Quest, Ages 8–10</h1>
+      <p>A castle was not just a home for a lord and lady. It was a small town, full of cooks, guards, messengers, blacksmiths and stable hands, all with jobs to do from sunrise to sunset. Today you will pick three castle jobs, act out a day in each one, and make a timetable of a castle day.</p>
+    </div>
+  </header>
+
+  <main class="chore-main">
+    <article class="container chore-layout">
+
+      <div class="quest-badges" aria-label="Quest details">
+        <span class="quest-badge">Ages 8&ndash;10</span>
+        <span class="quest-badge">Humanities</span>
+        <span class="quest-badge">60 minutes</span>
+        <span class="quest-badge quest-badge--points">Suggested reward: <span id="pointsBadge">10 DooCoins</span></span>
+      </div>
+
+      <section class="quest-card" id="questCard" aria-labelledby="quest-title">
+        <h2 id="quest-title">Live a Day as a Castle Worker</h2>
+        <figure class="quest-photo">
+          <img src="/quests/images/a-day-in-a-castle.jpg" alt="A castle courtyard seen from above, with a kitchen full of bread and vegetables, a stable with hay, a guard tower, a well and baskets of food" width="1000" height="666">
+        </figure>
+        <p>A castle was not just a home for a lord and lady. It was a small town, full of cooks, guards, messengers, blacksmiths and stable hands, all with jobs to do from sunrise to sunset. Today you will pick three castle jobs, act out a day in each one, and make a timetable of a castle day. This quest is about the people and their work, not about building a castle. News travelled by messenger, on foot or on horseback, food was cooked in a separate kitchen because of the fire, and guards watched from the walls day and night.</p>
+
+        <h3>You will need</h3>
+        <ul>
+          <li>Paper and a pencil</li>
+          <li>A ruler</li>
+          <li>Three pieces of card, for job cards</li>
+          <li>Coloured pens</li>
+          <li>A timer or a clock</li>
+          <li>Dressing-up bits from home if you like, like an apron or a hat</li>
+        </ul>
+
+        <h3>What to do</h3>
+        <ol>
+          <li><strong>Meet the castle.</strong> Draw a simple map of a castle: the great hall, the kitchen, the stables, the walls and the gate. Mark where each worker spends the day.</li>
+          <li><strong>Pick three jobs.</strong> Choose three from this list: cook, guard, messenger, blacksmith, stable hand, baker. Write each one on a card, with its main task underneath.</li>
+          <li><strong>Plan the day.</strong> Make a timetable from morning to night. The cook starts before sunrise to light the kitchen fire, the guard walks the walls, the messenger rides out with news, and the baker kneads dough for the evening meal.</li>
+          <li><strong>Act out the morning.</strong> Play the first job for 10 minutes. The cook plans a meal from bread, vegetables and stew. The guard checks the gate and calls out who may enter. The messenger practises a message to deliver word for word.</li>
+          <li><strong>Act out the afternoon.</strong> Play the second job for 10 minutes. The blacksmith mends a horseshoe, the stable hand feeds the horses and clears out the stalls, the baker kneads dough and shapes loaves.</li>
+          <li><strong>Act out the evening.</strong> Play the third job for 10 minutes. The cook serves the meal in the great hall, the guard locks the gate at sunset, the messenger reports back to the lord.</li>
+          <li><strong>Tell the day.</strong> Read your timetable to a grown-up and say which job was hardest, which job you liked best, and which you would choose for real.</li>
+        </ol>
+
+        <h3>Level up</h3>
+        <p>Add a fourth job to your timetable, a job you invent yourself, and explain what the castle would miss without it.</p>
+
+        <h3>Grown-up check-ins</h3>
+        <ul>
+          <li><strong>Show me:</strong> show me your castle map and timetable, and tell me where each worker spends the day.</li>
+          <li><strong>Tell me:</strong> tell me which job you found hardest to act out, and why.</li>
+        </ul>
+
+        <p><strong>Adult supervision:</strong> a grown-up stays nearby for the role play. No real fires, no real tools, and no climbing on furniture to act out the walls.</p>
+
+        <div class="quest-actions">
+          <button class="btn btn-primary" type="button" id="printBtn">Print quest</button>
+          <button class="btn btn-outline" type="button" id="copyBtn">Copy as text</button>
+          <span class="points-stepper" role="group" aria-label="Suggested reward in DooCoins">
+            <button type="button" id="pointsDown" aria-label="Fewer DooCoins">&minus;</button>
+            <output id="pointsValue" aria-live="polite">10 DooCoins</output>
+            <button type="button" id="pointsUp" aria-label="More DooCoins">+</button>
+          </span>
+        </div>
+        <p class="quest-note">Suggested reward only, your family sets the DooCoins value, 10 is a placeholder.</p>
+
+        <div class="quest-actions" id="getDooCoins">
+<div class="store-badges">
+  <a href="https://apps.apple.com/us/app/doocoins-parent/id6756608935" class="store-badge" aria-label="Download on the App Store">
+    <svg class="store-badge-icon" viewBox="0 0 384 512" fill="currentColor"><path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-62.1 24-72.5-24 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg>
+    <span class="store-badge-text"><small>Download on the</small><strong>App Store</strong></span>
+  </a>
+  <a href="https://play.google.com/store/apps/details?id=com.doocoins.parent" class="store-badge" aria-label="Get it on Google Play">
+    <svg class="store-badge-icon" viewBox="0 0 512 512" fill="currentColor"><path d="M325.3 234.3L104.6 13l280.8 161.2-60.1 60.1zM47 0C34 6.8 25.3 19.2 25.3 35.3v441.3c0 16.1 8.7 28.5 21.7 35.3l256.6-256L47 0zm425.2 225.6l-58.9-34.1-65.7 64.5 65.7 64.5 60.1-34.1c18-14.3 18-46.5-1.2-60.8zM104.6 499l280.8-161.2-60.1-60.1L104.6 499z"/></svg>
+    <span class="store-badge-text"><small>GET IT ON</small><strong>Google Play</strong></span>
+  </a>
+</div>
+        </div>
+        <p class="quest-note quest-note--send">Send to DooCoins coming soon. Soon you will be able to send this quest straight to your child&rsquo;s DooCoins tasks.</p>
+
+        <p class="quest-footer">DooQuests &middot; doo.co &middot; A Day in a Castle Quest, Ages 8&ndash;10 &middot; https://doo.co/quests/ages-8-10/humanities/a-day-in-a-castle.html</p>
+      </section>
+
+      <section class="chore-section" aria-labelledby="more-title">
+        <h2 id="more-title">More Humanities Quests</h2>
+        <p>More Humanities Quests are coming with Batch 1.</p>
+        <div class="age-grid">
+          <a href="/quests/humanities/">Browse all Humanities Quests</a>
+          <a href="/quests/">Browse all Quests</a>
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a class="logo" href="/">
+          <img src="/logo.svg" alt="DooCoins" class="logo-icon">
+          <span class="logo-text">DooCoins</span>
+        </a>
+      </div>
+      <div class="footer-links">
+        <a href="/quests/">Quests</a>
+        <a href="/chores-by-age.html">Chores by Age</a>
+        <a href="/faq.html">FAQ</a>
+        <a href="/privacy.html">Privacy Policy</a>
+        <a href="mailto:hello@doo.co">hello@doo.co</a>
+      </div>
+    </div>
+    <div class="container">
+      <p class="footer-copy">&copy; 2026 DooCoins. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <div class="copy-dialog" id="copyDialog" role="dialog" aria-modal="true" aria-labelledby="copyDialogTitle">
+    <div class="copy-dialog-box">
+      <h2 id="copyDialogTitle">Copy this quest</h2>
+      <p>Copying to the clipboard was blocked, so the text is selected below. Copy it yourself with Ctrl+C or Cmd+C.</p>
+      <textarea id="copyText" readonly></textarea>
+      <button class="btn btn-primary" type="button" id="copyClose">Done</button>
+    </div>
+  </div>
+
+  <script>
+    // Burger menu, same pattern as the existing site pages.
+    var burgerToggle = document.getElementById('burgerToggle');
+    var mobileMenu = document.getElementById('mobileMenu');
+    burgerToggle.addEventListener('click', function() {
+      burgerToggle.classList.toggle('active');
+      mobileMenu.classList.toggle('active');
+    });
+    mobileMenu.querySelectorAll('a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        burgerToggle.classList.remove('active');
+        mobileMenu.classList.remove('active');
+      });
+    });
+
+    // Suggested-points stepper. Placeholder value (10 DooCoins) pending
+    // decision D11 (reward-point range accepted by DooCoins).
+    // Changing the value updates the badge, the print footer and the copy text.
+    var points = 10;
+    var pointsValue = document.getElementById('pointsValue');
+    var pointsBadge = document.getElementById('pointsBadge');
+    function renderPoints() {
+      pointsValue.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+      pointsBadge.textContent = points + (points === 1 ? ' DooCoin' : ' DooCoins');
+    }
+    document.getElementById('pointsDown').addEventListener('click', function() {
+      if (points > 1) { points -= 1; renderPoints(); }
+    });
+    document.getElementById('pointsUp').addEventListener('click', function() {
+      if (points < 100) { points += 1; renderPoints(); }
+    });
+
+    // Print: one page, navigation hidden by the print stylesheet above.
+    document.getElementById('printBtn').addEventListener('click', function() {
+      window.print();
+    });
+
+    // Copy as text: plain text, no markup (F5).
+    function questText() {
+      return [
+        'A Day in a Castle Quest, Ages 8-10',
+        '',
+        'A castle was not just a home for a lord and lady. It was a small town, full of cooks, guards, messengers, blacksmiths and stable hands. Today you will pick three castle jobs, act out a day in each one, and make a timetable of a castle day.',
+        '',
+        'You will need: paper and a pencil; a ruler; three pieces of card, for job cards; coloured pens; a timer or a clock; dressing-up bits from home if you like, like an apron or a hat.',
+        '',
+        '1. Meet the castle: draw a simple map with the great hall, the kitchen, the stables, the walls and the gate.',
+        '2. Pick three jobs: cook, guard, messenger, blacksmith, stable hand or baker. Write each one on a card.',
+        '3. Plan the day: make a timetable from morning to night.',
+        '4. Act out the morning: play the first job for 10 minutes.',
+        '5. Act out the afternoon: play the second job for 10 minutes.',
+        '6. Act out the evening: play the third job for 10 minutes.',
+        '7. Tell the day: read your timetable to a grown-up and say which job was hardest and which you would choose for real.',
+        '',
+        'Level up: add a fourth job to your timetable, a job you invent yourself, and explain what the castle would miss without it.',
+        '',
+        'Grown-up check-ins: Show me your castle map and timetable - where does each worker spend the day? Tell me which job you found hardest to act out, and why.',
+        '',
+        'Suggested reward only, your family sets the DooCoins value, ' + points + ' is a placeholder.',
+        'Adult supervision: a grown-up stays nearby for the role play. No real fires, no real tools, and no climbing on furniture.',
+        'DooQuests - https://doo.co/quests/ages-8-10/humanities/a-day-in-a-castle.html'
+      ].join('\n');
+    }
+    document.getElementById('copyBtn').addEventListener('click', function() {
+      var text = questText();
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(function() { showCopyDialog(text); });
+      } else {
+        showCopyDialog(text);
+      }
+    });
+    function showCopyDialog(text) {
+      var dialog = document.getElementById('copyDialog');
+      var area = document.getElementById('copyText');
+      area.value = text;
+      dialog.classList.add('open');
+      area.focus();
+      area.select();
+    }
+    document.getElementById('copyClose').addEventListener('click', function() {
+      document.getElementById('copyDialog').classList.remove('open');
+    });
+    document.querySelectorAll('.store-badge').forEach(function(link) {
+      link.addEventListener('click', function() {
+        gtag('event', 'get_doocoins_tap');
+      });
+    });
+  </script>
+</body>
+</html>
