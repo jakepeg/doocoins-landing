@@ -56,6 +56,10 @@
     {
       "@type": "HowToSupply",
       "name": "100 ml milk"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "Oven gloves"
     }
   ],
   "step": [
@@ -67,7 +71,7 @@
     {
       "@type": "HowToStep",
       "name": "Step 2",
-      "text": "Mix the batter. Crack the eggs into the bowl, add the milk and stir. Tip in the flour and baking powder and stir gently until just mixed. Thick batter makes thick pancakes; add a splash more milk if it will not pour."
+      "text": "Mix the batter. Crack the eggs into the bowl, add the milk and stir. Wash your hands after cracking the eggs. Tip in the flour and baking powder and stir gently until just mixed. Thick batter makes thick pancakes; add a splash more milk if it will not pour."
     },
     {
       "@type": "HowToStep",
@@ -77,12 +81,12 @@
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Cook the first pancake. Spoon about 2 tablespoons of batter into the pan for each pancake and cook for 1\u20132 minutes, until bubbles appear on the top and the edges look set."
+      "text": "Cook the first pancake. A grown-up spoons about 2 tablespoons of batter into the pan for each pancake and cooks for 1\u20132 minutes, until bubbles appear on the top and the edges look set."
     },
     {
       "@type": "HowToStep",
       "name": "Step 5",
-      "text": "Flip and finish. Slide the spatula underneath and flip the pancake over in one quick movement. Cook for 1 more minute until golden on both sides. Stack the pancakes on a plate and serve with sliced banana and a drizzle of honey."
+      "text": "Flip and finish. A grown-up slides the spatula underneath and flips the pancake over in one quick movement, or guides your child's hand. Cook for 1 more minute until golden on both sides. Stack the pancakes on a plate and serve with sliced banana and a drizzle of honey."
     }
   ]
 }
@@ -137,6 +141,8 @@
     .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
     .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
     .mobile-menu a.mobile-menu__sub { padding-left: 32px; font-size: 0.95rem; }
+
+    .bread-links, .bread-links a, .bread-links a:link, .bread-links a:visited, .bread-links a:hover, .bread-links a:active { color: var(--text-secondary); }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNWT85LRH"></script>
   <script>
@@ -231,6 +237,7 @@
           <li>A jug for the milk</li>
           <li>A non-stick frying pan</li>
           <li>A spatula and a plate</li>
+          <li>Oven gloves</li>
         </ul>
 
         <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
@@ -248,17 +255,17 @@
         <h3>What to do</h3>
         <ol>
           <li><strong>Mash the bananas.</strong> Peel the bananas into the bowl and mash them with a fork until they are soft and mostly smooth, a few small lumps are fine.</li>
-          <li><strong>Mix the batter.</strong> Crack the eggs into the bowl, add the milk and stir. Tip in the flour and baking powder and stir gently until just mixed. Thick batter makes thick pancakes; add a splash more milk if it will not pour.</li>
+          <li><strong>Mix the batter.</strong> Crack the eggs into the bowl, add the milk and stir. Wash your hands after cracking the eggs. Tip in the flour and baking powder and stir gently until just mixed. Thick batter makes thick pancakes; add a splash more milk if it will not pour.</li>
           <li><strong>Heat the pan, grown-up only.</strong> A grown-up puts the pan on a medium heat and adds a small knob of butter or a teaspoon of oil. When the butter stops sizzling, the pan is ready.</li>
-          <li><strong>Cook the first pancake.</strong> Spoon about 2 tablespoons of batter into the pan for each pancake and cook for 1–2 minutes, until bubbles appear on the top and the edges look set.</li>
-          <li><strong>Flip and finish.</strong> Slide the spatula underneath and flip the pancake over in one quick movement. Cook for 1 more minute until golden on both sides. Stack the pancakes on a plate and serve with sliced banana and a drizzle of honey.</li>
+          <li><strong>Cook the first pancake.</strong> A grown-up spoons about 2 tablespoons of batter into the pan for each pancake and cooks for 1–2 minutes, until bubbles appear on the top and the edges look set.</li>
+          <li><strong>Flip and finish.</strong> A grown-up slides the spatula underneath and flips the pancake over in one quick movement, or guides your child's hand. Cook for 1 more minute until golden on both sides. Stack the pancakes on a plate and serve with sliced banana and a drizzle of honey.</li>
         </ol>
 
         <h3>Allergy note</h3>
-        <p>Contains egg, milk and wheat/gluten (flour). Honey is in the serving suggestion. Do not give honey to children under 1 year old.</p>
+        <p>Contains egg, milk and wheat/gluten (flour). Honey is in the serving suggestion, for the family to add at the table. Honey is not suitable for babies under 1 year old.</p>
 
         <h3>Level up</h3>
-        <p>Ask a grown-up to look up what makes a pancake rise, and try the recipe again with blueberries stirred into the batter.</p>
+        <p>Try the recipe again with blueberries stirred into the batter, and see if the bubbles still tell you when to flip.</p>
 
         <h3>Grown-up check-ins</h3>
         <ul>
@@ -437,7 +444,7 @@
 
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Banana Pancakes, Ages 8-10\n\nSoft, sweet pancakes made from ripe bananas. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. Mash the bananas. 2. Stir in eggs, milk, flour and baking powder. 3. A grown-up heats the pan with butter or oil. 4. Cook spoonfuls for 1-2 minutes until bubbles appear. 5. Flip, cook 1 more minute, serve with banana and honey.\n\nLevel up: ask a grown-up to look up what makes a pancake rise.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up works the hot pan. Contains egg, milk and wheat.";
+      return "Banana Pancakes, Ages 8-10\n\nSoft, sweet pancakes made from ripe bananas. In about 20 minutes your child mashes, mixes and watches for bubbles, while a grown-up works the hot pan.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. Mash the bananas. 2. Stir in eggs, milk, flour and baking powder. 3. A grown-up heats the pan with butter or oil. 4. A grown-up cooks spoonfuls for 1-2 minutes until bubbles appear. 5. A grown-up flips, cooks 1 more minute, serves with banana and honey.\n\nLevel up: try the recipe again with blueberries stirred into the batter.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up works the hot pan. Contains egg, milk and wheat.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();

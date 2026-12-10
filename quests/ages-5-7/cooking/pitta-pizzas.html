@@ -52,32 +52,41 @@
     {
       "@type": "HowToSupply",
       "name": "1/2 red pepper, finely chopped"
+    },
+    {
+      "@type": "HowToSupply",
+      "name": "Oven gloves"
     }
   ],
   "step": [
     {
       "@type": "HowToStep",
       "name": "Step 1",
-      "text": "Heat the oven. A grown-up heats the oven to 200\u00b0C / 400\u00b0F (Gas Mark 6) and puts the lined baking tray inside to warm for a few minutes."
+      "text": "Heat the oven. A grown-up heats the oven to 200\u00b0C / 400\u00b0F (Gas Mark 6, 180\u00b0C fan). Leave the lined tray on the side, ready for the pizzas."
     },
     {
       "@type": "HowToStep",
       "name": "Step 2",
-      "text": "Spread the sauce. Lay a pitta bread flat and spoon 1 tablespoon of tomato sauce onto it. Spread it almost to the edge, the crust is the handle."
+      "text": "Prep the toppings, grown-up only. A grown-up finely chops the red pepper and drains the sweetcorn, then puts them in the small bowl."
     },
     {
       "@type": "HowToStep",
       "name": "Step 3",
-      "text": "Sprinkle the cheese. Scatter a quarter of the grated cheese over each pitta, so the sauce is covered."
+      "text": "Spread the sauce. Lay a pitta bread flat and spoon 1 tablespoon of tomato sauce onto it. Spread it almost to the edge, the crust is the handle."
     },
     {
       "@type": "HowToStep",
       "name": "Step 4",
-      "text": "Choose the toppings. Add pepper and sweetcorn however you like, a face, a pattern, or a jumble. Leave a little space so the cheese can melt and hold everything together."
+      "text": "Sprinkle the cheese. Scatter a quarter of the grated cheese over each pitta, so the sauce is covered."
     },
     {
       "@type": "HowToStep",
       "name": "Step 5",
+      "text": "Choose the toppings. Add pepper and sweetcorn however you like, a face, a pattern, or a jumble. Leave a little space so the cheese can melt and hold everything together."
+    },
+    {
+      "@type": "HowToStep",
+      "name": "Step 6",
       "text": "Bake, grown-up only. A grown-up puts the tray in the oven for 8\u201310 minutes, until the cheese is melted and bubbling and the edges are golden. A grown-up takes the tray out and lets the pizzas cool for 2 minutes before eating."
     }
   ]
@@ -133,6 +142,8 @@
     .nav-dropdown ul li a { display: block; padding: 8px 16px; color: var(--text-primary); }
     .nav-dropdown ul li a:hover { background: var(--bg-alt); color: var(--navy); }
     .mobile-menu a.mobile-menu__sub { padding-left: 32px; font-size: 0.95rem; }
+
+    .bread-links, .bread-links a, .bread-links a:link, .bread-links a:visited, .bread-links a:hover, .bread-links a:active { color: var(--text-secondary); }
   </style>
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-RWNWT85LRH"></script>
   <script>
@@ -226,6 +237,7 @@
           <li>A baking tray lined with baking paper</li>
           <li>A spoon for spreading</li>
           <li>A small bowl for toppings</li>
+          <li>Oven gloves</li>
         </ul>
 
         <h3 id="ingredientsHeading">Ingredients (serves 4)</h3>
@@ -239,7 +251,8 @@
 
         <h3>What to do</h3>
         <ol>
-          <li><strong>Heat the oven.</strong> A grown-up heats the oven to 200°C / 400°F (Gas Mark 6) and puts the lined baking tray inside to warm for a few minutes.</li>
+          <li><strong>Heat the oven.</strong> A grown-up heats the oven to 200°C / 400°F (Gas Mark 6, 180°C fan). Leave the lined tray on the side, ready for the pizzas.</li>
+          <li><strong>Prep the toppings, grown-up only.</strong> A grown-up finely chops the red pepper and drains the sweetcorn, then puts them in the small bowl.</li>
           <li><strong>Spread the sauce.</strong> Lay a pitta bread flat and spoon 1 tablespoon of tomato sauce onto it. Spread it almost to the edge, the crust is the handle.</li>
           <li><strong>Sprinkle the cheese.</strong> Scatter a quarter of the grated cheese over each pitta, so the sauce is covered.</li>
           <li><strong>Choose the toppings.</strong> Add pepper and sweetcorn however you like, a face, a pattern, or a jumble. Leave a little space so the cheese can melt and hold everything together.</li>
@@ -250,7 +263,7 @@
         <p>Contains wheat/gluten (pitta bread) and milk (mozzarella). Use gluten-free pittas and dairy-free cheese if your family needs them, and check the sauce label.</p>
 
         <h3>Level up</h3>
-        <p>Ask a grown-up to look up where pitta bread comes from, and what other flatbreads people eat around the world.</p>
+        <p>Invent a pizza face using three toppings, and give it a name.</p>
 
         <h3>Grown-up check-ins</h3>
         <ul>
@@ -429,7 +442,7 @@
 
     document.getElementById('printBtn').addEventListener('click', function() { window.print(); });
     function questText() {
-      return "Pitta Pizzas, Ages 5-7\n\nMini pizzas on pitta breads, made your own way. In about 20 minutes your child spreads, sprinkles and chooses the toppings - a grown-up does the oven part.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up heats the oven to 200°C / 400°F (Gas Mark 6). 2. Spread 1 tbsp sauce on each pitta. 3. Sprinkle cheese over each one. 4. Add pepper and sweetcorn. 5. A grown-up bakes for 8-10 minutes until the cheese bubbles, then cools for 2 minutes.\n\nLevel up: ask a grown-up to look up where pitta bread comes from.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the oven and hot tray. Wait 2 minutes before eating.";
+      return "Pitta Pizzas, Ages 5-7\n\nMini pizzas on pitta breads, made your own way. In about 20 minutes your child spreads, sprinkles and chooses the toppings - a grown-up does the oven part.\n\n" + "Ingredients (serves " + serves + "): " + scaledIngredientsText() + ".\n\n" + "1. A grown-up heats the oven to 200°C / 400°F (Gas Mark 6, 180°C fan). 2. A grown-up chops the red pepper and drains the sweetcorn. 3. Spread 1 tbsp sauce on each pitta. 4. Sprinkle cheese over each one. 5. Add pepper and sweetcorn. 6. A grown-up bakes for 8-10 minutes until the cheese bubbles, then cools for 2 minutes.\n\nLevel up: invent a pizza face using three toppings.\n\nSuggested reward only, your family sets the DooCoins value, 10 is a placeholder.\nAdult supervision: a grown-up handles the oven and hot tray. Wait 2 minutes before eating.";
     }
     document.getElementById('copyBtn').addEventListener('click', function() {
       var text = questText();
