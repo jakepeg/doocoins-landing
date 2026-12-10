@@ -1102,11 +1102,12 @@ ul {
   }
 
   .phone-mockup {
-    width: 240px;
+    width: 300px;
+    max-width: 86vw;
   }
 
   .slideshow-container {
-    max-height: 500px;
+    max-height: 600px;
   }
 
   .slide-notification {
@@ -1195,11 +1196,15 @@ ul {
 
   .phone-mockup,
   .phone-mockup-sm {
-    width: 220px;
+    width: 310px;
+    max-width: 86vw;
   }
 
   .slideshow-container {
-    max-height: 400px;
+    width: 310px;
+    max-width: 86vw;
+    height: auto;
+    max-height: none;
   }
 
   .slide {
