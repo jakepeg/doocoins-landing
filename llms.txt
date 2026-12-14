@@ -29,3 +29,98 @@ DooCoins is a family chore and rewards app for parents and kids.
 ## Data Use Notes
 - Chore recommendations are age-band guidance for family education.
 - Rewards are example values and are customizable per household.
+
+## DooQuests
+
+Free printable quests for children aged 5-14, in seven categories (80 quests).
+Each quest is a short activity a parent and child do together, with a
+suggested DooCoins reward the family sets.
+
+- https://doo.co/quests/
+- https://doo.co/quests/money/
+- https://doo.co/quests/stem/
+- https://doo.co/quests/nature/
+- https://doo.co/quests/creative/
+- https://doo.co/quests/humanities/
+- https://doo.co/quests/life-skills/
+- https://doo.co/quests/cooking/
+- https://doo.co/quests/ages-11-12/cooking/cheesy-veg-muffins.html
+- https://doo.co/quests/ages-11-12/cooking/homemade-fish-fingers.html
+- https://doo.co/quests/ages-11-12/cooking/mince-pies.html
+- https://doo.co/quests/ages-11-12/cooking/spaghetti-bolognese.html
+- https://doo.co/quests/ages-11-12/creative/make-a-story-comic.html
+- https://doo.co/quests/ages-11-12/humanities/inventors-and-inventions.html
+- https://doo.co/quests/ages-11-12/humanities/make-a-time-capsule.html
+- https://doo.co/quests/ages-11-12/life-skills/iron-a-t-shirt.html
+- https://doo.co/quests/ages-11-12/life-skills/load-the-dishwasher.html
+- https://doo.co/quests/ages-11-12/money/digital-money-and-cyber-safety.html
+- https://doo.co/quests/ages-11-12/money/household-utility-audit.html
+- https://doo.co/quests/ages-11-12/money/interest-and-compound-growth.html
+- https://doo.co/quests/ages-11-12/money/my-first-budget-plan.html
+- https://doo.co/quests/ages-11-12/money/price-detective.html
+- https://doo.co/quests/ages-11-12/money/recipe-cost-calculator.html
+- https://doo.co/quests/ages-11-12/money/young-entrepreneur-product-pitch.html
+- https://doo.co/quests/ages-11-12/nature/grow-a-seed-diary.html
+- https://doo.co/quests/ages-11-12/nature/plastic-footprint-audit.html
+- https://doo.co/quests/ages-11-12/stem/kitchen-fractions-and-bake-off.html
+- https://doo.co/quests/ages-11-12/stem/light-and-shadows-hunt.html
+- https://doo.co/quests/ages-11-12/stem/volcanoes-and-tectonic-forces.html
+- https://doo.co/quests/ages-13-14/cooking/cook-a-family-meal-from-scratch.html
+- https://doo.co/quests/ages-13-14/cooking/roast-potatoes-extra-crispy.html
+- https://doo.co/quests/ages-13-14/cooking/soda-bread-from-start-to-finish.html
+- https://doo.co/quests/ages-13-14/creative/junk-model-invention-lab.html
+- https://doo.co/quests/ages-13-14/humanities/interview-a-grandparent-oral-history.html
+- https://doo.co/quests/ages-13-14/life-skills/do-a-full-wash.html
+- https://doo.co/quests/ages-13-14/life-skills/iron-a-shirt.html
+- https://doo.co/quests/ages-13-14/life-skills/look-after-a-pet-for-a-day.html
+- https://doo.co/quests/ages-13-14/money/earn-it-price-a-job.html
+- https://doo.co/quests/ages-13-14/money/pocket-money-week-planner.html
+- https://doo.co/quests/ages-13-14/nature/wildlife-friendly-garden-plan.html
+- https://doo.co/quests/ages-13-14/stem/bridge-building-challenge.html
+- https://doo.co/quests/ages-5-7/cooking/christmas-tree-pizzas.html
+- https://doo.co/quests/ages-5-7/cooking/hot-chocolate-with-marshmallows.html
+- https://doo.co/quests/ages-5-7/cooking/pitta-pizzas.html
+- https://doo.co/quests/ages-5-7/cooking/rainbow-fruit-skewers.html
+- https://doo.co/quests/ages-5-7/cooking/rice-paper-rolls.html
+- https://doo.co/quests/ages-5-7/creative/draw-your-own-dinosaur.html
+- https://doo.co/quests/ages-5-7/creative/make-a-puppet-show.html
+- https://doo.co/quests/ages-5-7/humanities/ancient-castles-and-knights.html
+- https://doo.co/quests/ages-5-7/life-skills/make-your-bed.html
+- https://doo.co/quests/ages-5-7/life-skills/sort-the-washing.html
+- https://doo.co/quests/ages-5-7/life-skills/tidy-your-bedroom.html
+- https://doo.co/quests/ages-5-7/money/coin-master-saving-vs-spending.html
+- https://doo.co/quests/ages-5-7/money/coin-scavenger-hunt.html
+- https://doo.co/quests/ages-5-7/money/give-some-kindness-coins.html
+- https://doo.co/quests/ages-5-7/money/household-helper-challenge.html
+- https://doo.co/quests/ages-5-7/money/needs-vs-wants-detective.html
+- https://doo.co/quests/ages-5-7/money/pretend-grocery-store.html
+- https://doo.co/quests/ages-5-7/nature/backyard-bug-explorer.html
+- https://doo.co/quests/ages-5-7/nature/recycling-sort-game.html
+- https://doo.co/quests/ages-5-7/stem/dinosaur-fossil-hunter.html
+- https://doo.co/quests/ages-5-7/stem/five-senses-detective.html
+- https://doo.co/quests/ages-5-7/stem/shape-scavenger-hunt.html
+- https://doo.co/quests/ages-8-10/cooking/banana-pancakes.html
+- https://doo.co/quests/ages-8-10/cooking/gingerbread-people.html
+- https://doo.co/quests/ages-8-10/cooking/hidden-veg-tomato-pasta.html
+- https://doo.co/quests/ages-8-10/cooking/reindeer-cupcakes.html
+- https://doo.co/quests/ages-8-10/cooking/simple-sushi.html
+- https://doo.co/quests/ages-8-10/creative/design-a-board-game.html
+- https://doo.co/quests/ages-8-10/humanities/a-day-in-a-castle.html
+- https://doo.co/quests/ages-8-10/humanities/ancient-egypt-and-hieroglyphics.html
+- https://doo.co/quests/ages-8-10/life-skills/feed-and-groom-the-pet.html
+- https://doo.co/quests/ages-8-10/life-skills/fold-the-laundry.html
+- https://doo.co/quests/ages-8-10/life-skills/organise-your-bedroom.html
+- https://doo.co/quests/ages-8-10/money/budgeting-a-family-movie-night.html
+- https://doo.co/quests/ages-8-10/money/impulse-buy-delay.html
+- https://doo.co/quests/ages-8-10/money/lemonade-stand-planner.html
+- https://doo.co/quests/ages-8-10/money/save-for-a-goal-tracker.html
+- https://doo.co/quests/ages-8-10/money/saving-vs-spending-jars.html
+- https://doo.co/quests/ages-8-10/money/supermarket-price-inspector.html
+- https://doo.co/quests/ages-8-10/nature/local-ecosystem-scavenger-hunt.html
+- https://doo.co/quests/ages-8-10/nature/mini-beast-hunt.html
+- https://doo.co/quests/ages-8-10/stem/multiplication-array-game.html
+- https://doo.co/quests/ages-8-10/stem/simple-machines-lab.html
+- https://doo.co/quests/ages-8-10/stem/solar-system-voyager.html
+- https://doo.co/quests/ages-8-10/stem/space-phases-of-the-moon.html
+- https://doo.co/quests/ages-8-10/stem/times-table-treasure-hunt.html
+- https://doo.co/quests/ages-8-10/stem/volcano-eruption.html
